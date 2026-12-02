@@ -1,0 +1,9 @@
+[project]
+name = "rag-study"
+version = "0.1.0"
+description = "Estudo de RAG (Retrieval-Augmented Generation) do zero, com Ollama"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "requests>=2.31",
+]
