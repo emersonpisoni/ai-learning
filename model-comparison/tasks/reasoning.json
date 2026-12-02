@@ -1,0 +1,18 @@
+{
+  "description": "Problemas de lógica e matemática com vários passos e uma resposta exata.",
+  "system": "Resolva o problema. Pode mostrar o raciocínio, mas termine com uma última linha no formato exato: RESPOSTA: <resposta>. A resposta é o que a pergunta pede (um número ou uma palavra, como um nome). Se for número, escreva sem unidade e sem símbolo de moeda.",
+  "items": [
+    {"id": "rsn-01", "prompt": "Um produto custa R$ 200. Ele recebe um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?", "expected": 198},
+    {"id": "rsn-02", "prompt": "Ana é mais velha que Bruno. Carla é mais nova que Bruno. Daniel é mais velho que Ana. Quem é o segundo mais velho?", "expected": "Ana"},
+    {"id": "rsn-03", "prompt": "Um caderno e uma caneta custam juntos R$ 11,00. O caderno custa R$ 10,00 a mais que a caneta. Quanto custa a caneta, em reais?", "expected": 0.5},
+    {"id": "rsn-04", "prompt": "Quantos dias úteis (de segunda a sexta) há entre 1 e 14 de março de 2026, incluindo os dois dias? Considere que 1º de janeiro de 2026 foi uma quinta-feira e que não há feriados.", "expected": 10},
+    {"id": "rsn-05", "prompt": "Uma torneira enche um tanque em 6 horas e outra enche o mesmo tanque em 3 horas. Abertas juntas, em quantas horas enchem o tanque?", "expected": 2},
+    {"id": "rsn-06", "prompt": "Em uma reunião há 12 pessoas, e cada uma aperta a mão de todas as outras exatamente uma vez. Quantos apertos de mão acontecem?", "expected": 66},
+    {"id": "rsn-07", "prompt": "Se 3 máquinas fazem 3 peças em 3 minutos, quantos minutos 100 máquinas levam para fazer 100 peças?", "expected": 3},
+    {"id": "rsn-08", "prompt": "Uma loja vende camisetas a R$ 40 cada. Há uma promoção 'leve 3, pague 2' e, depois dela, um cupom de 15% de desconto sobre o total. Quanto paga, em reais, quem leva 7 camisetas?", "expected": 170},
+    {"id": "rsn-09", "prompt": "Numa ilha, cavaleiros sempre dizem a verdade e mentirosos sempre mentem. A diz: 'B é mentiroso'. B diz: 'A e eu somos do mesmo tipo'. A é cavaleiro ou mentiroso?", "expected": "cavaleiro"},
+    {"id": "rsn-10", "prompt": "Qual é o menor número inteiro positivo que deixa resto 1 quando dividido por 2, 3, 4, 5 e 6, e que é divisível por 7?", "expected": 301},
+    {"id": "rsn-11", "prompt": "Numa sequência, cada termo a partir do terceiro é a soma dos dois anteriores. O 1º termo é 2 e o 5º termo é 19. Qual é o 2º termo?", "expected": 5},
+    {"id": "rsn-12", "prompt": "Quantas vezes o dígito 1 aparece quando escrevemos todos os números inteiros de 1 a 100?", "expected": 21}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "description": "Extrair cliente, valor, data e cidade de um texto livre, em JSON.",
+  "system": "Hoje é 2026-03-10, terça-feira. Extraia do texto um JSON com exatamente estes campos: \"cliente\" (nome completo da pessoa, sem títulos como Sr. ou Sra.), \"valor\" (número em reais, sem símbolo; é o valor total pago ou cobrado nesta transação), \"data\" (a única data que aparece no texto, no formato AAAA-MM-DD; se ela for relativa, como ontem ou amanhã, calcule a partir de hoje; nunca use a data de hoje se o texto trouxer outra) e \"cidade\". Responda somente com o JSON, sem comentários.",
+  "items": [
+    {"id": "ext-01", "prompt": "Pedido fechado com Mariana Costa, de Curitiba, no valor de R$ 1.250,00, com entrega em 15/04/2026.",
+     "expected": {"cliente": "Mariana Costa", "valor": 1250.0, "data": "2026-04-15", "cidade": "Curitiba"}},
+    {"id": "ext-02", "prompt": "Recebemos de João Pedro Alves o pagamento de dois mil e quinhentos reais em 3 de março de 2026, em Porto Alegre.",
+     "expected": {"cliente": "João Pedro Alves", "valor": 2500.0, "data": "2026-03-03", "cidade": "Porto Alegre"}},
+    {"id": "ext-03", "prompt": "Ontem a Fernanda Lima, lá de Recife, fechou um contrato de R$ 980,50.",
+     "expected": {"cliente": "Fernanda Lima", "valor": 980.5, "data": "2026-03-09", "cidade": "Recife"}},
+    {"id": "ext-04", "prompt": "A visita técnica ao cliente Roberto Nunes, em Belo Horizonte, custa R$ 350 e foi marcada para amanhã.",
+     "expected": {"cliente": "Roberto Nunes", "valor": 350.0, "data": "2026-03-11", "cidade": "Belo Horizonte"}},
+    {"id": "ext-05", "prompt": "Orçamento — Cliente: Luciana Prado | Cidade: Florianópolis | Total: R$ 12.400,00 | Data do orçamento: 2026-03-06",
+     "expected": {"cliente": "Luciana Prado", "valor": 12400.0, "data": "2026-03-06", "cidade": "Florianópolis"}},
+    {"id": "ext-06", "prompt": "O Carlos (Carlos Eduardo Moura), de São Paulo, pediu reembolso de R$ 75,90 referente à compra de 28/02/2026.",
+     "expected": {"cliente": "Carlos Eduardo Moura", "valor": 75.9, "data": "2026-02-28", "cidade": "São Paulo"}},
+    {"id": "ext-07", "prompt": "Nesta sexta-feira, Beatriz Rocha vai pagar a primeira parcela, de R$ 600, na loja de Campinas.",
+     "expected": {"cliente": "Beatriz Rocha", "valor": 600.0, "data": "2026-03-13", "cidade": "Campinas"}},
+    {"id": "ext-08", "prompt": "Venda de 3 bicicletas a R$ 1.200 cada para Thiago Ramos, de Salvador, em 05/03/2026.",
+     "expected": {"cliente": "Thiago Ramos", "valor": 3600.0, "data": "2026-03-05", "cidade": "Salvador"}},
+    {"id": "ext-09", "prompt": "Em 1º de março, a empresa da Patrícia Gomes (Manaus) quitou R$ 4.000,00 de uma dívida total de R$ 10.000,00.",
+     "expected": {"cliente": "Patrícia Gomes", "valor": 4000.0, "data": "2026-03-01", "cidade": "Manaus"}},
+    {"id": "ext-10", "prompt": "Sr. Antônio Ferreira, residente em Fortaleza, deve pagar US$ 200 convertidos a R$ 5,00 por dólar, com vencimento daqui a uma semana.",
+     "expected": {"cliente": "Antônio Ferreira", "valor": 1000.0, "data": "2026-03-17", "cidade": "Fortaleza"}}
+  ]
+}

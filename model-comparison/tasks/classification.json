@@ -1,0 +1,21 @@
+{
+  "description": "Classificar tickets de suporte em uma de quatro categorias.",
+  "system": "Você classifica tickets de suporte de um software. Categorias: bug (algo não funciona como deveria), duvida (o cliente quer saber como fazer algo), sugestao (pedido de algo novo), cobranca (problema com pagamento, fatura ou valor cobrado). Responda somente com o nome da categoria, em minúsculas e sem acento.",
+  "items": [
+    {"id": "cls-01", "prompt": "O app fecha sozinho toda vez que tento anexar uma foto no chamado.", "expected": "bug"},
+    {"id": "cls-02", "prompt": "Como faço para exportar meu relatório mensal em PDF?", "expected": "duvida"},
+    {"id": "cls-03", "prompt": "Seria ótimo se vocês tivessem modo escuro no painel.", "expected": "sugestao"},
+    {"id": "cls-04", "prompt": "Fui cobrado duas vezes na fatura de março.", "expected": "cobranca"},
+    {"id": "cls-05", "prompt": "Depois da atualização de ontem, o botão salvar não faz nada e perco tudo que digitei.", "expected": "bug"},
+    {"id": "cls-06", "prompt": "Vocês poderiam permitir login com conta Google?", "expected": "sugestao"},
+    {"id": "cls-07", "prompt": "Meu cartão foi recusado, mas o valor apareceu no extrato do banco. E agora?", "expected": "cobranca"},
+    {"id": "cls-08", "prompt": "Onde encontro a opção de mudar o idioma da interface?", "expected": "duvida"},
+    {"id": "cls-09", "prompt": "Cancelei o plano semana passada e continuo sendo cobrado.", "expected": "cobranca"},
+    {"id": "cls-10", "prompt": "O gráfico mostra vendas negativas em dias em que vendi normalmente.", "expected": "bug"},
+    {"id": "cls-11", "prompt": "Quando filtro de 1 a 10 de maio, os pedidos do dia 10 nunca aparecem, mesmo existindo.", "expected": "bug"},
+    {"id": "cls-12", "prompt": "Gostaria de saber qual é o limite de usuários no plano básico.", "expected": "duvida"},
+    {"id": "cls-13", "prompt": "Dava para criar um atalho de teclado para duplicar tarefas? Hoje faço isso na mão toda hora.", "expected": "sugestao"},
+    {"id": "cls-14", "prompt": "A nota fiscal do mês veio com o valor do plano antigo, que era mais caro.", "expected": "cobranca"},
+    {"id": "cls-15", "prompt": "Adorei pagar o plano anual e descobrir que o desconto prometido simplesmente não foi aplicado.", "expected": "cobranca"}
+  ]
+}

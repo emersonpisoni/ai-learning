@@ -1,0 +1,193 @@
+{
+  "stats": {
+    "classification": {
+      "qwen3-1.7b": {
+        "n": 15,
+        "accuracy": 0.6666666666666666,
+        "avg_seconds": 0.22866666666666666,
+        "avg_output_tokens": 3.2,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
+      "haiku-5.5": {
+        "n": 15,
+        "accuracy": 1.0,
+        "avg_seconds": 0.7573333333333333,
+        "avg_output_tokens": 5.266666666666667,
+        "cost_per_task": 1.8273333333333333e-05,
+        "cost_per_correct": 1.8273333333333333e-05
+      },
+      "sonnet-5.5": {
+        "n": 15,
+        "accuracy": 1.0,
+        "avg_seconds": 0.8666666666666667,
+        "avg_output_tokens": 5.266666666666667,
+        "cost_per_task": 0.00036546666666666664,
+        "cost_per_correct": 0.00036546666666666664
+      },
+      "opus-5.5": {
+        "n": 15,
+        "accuracy": 1.0,
+        "avg_seconds": 0.8586666666666667,
+        "avg_output_tokens": 18.066666666666666,
+        "cost_per_task": 0.0009869333333333333,
+        "cost_per_correct": 0.0009869333333333333
+      }
+    },
+    "summary": {
+      "qwen3-1.7b": {
+        "n": 6,
+        "accuracy": 0.3333333333333333,
+        "avg_seconds": 1.6633333333333333,
+        "avg_output_tokens": 83.0,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
+      "haiku-5.5": {
+        "n": 6,
+        "accuracy": 0.0,
+        "avg_seconds": 1.2083333333333333,
+        "avg_output_tokens": 159.83333333333334,
+        "cost_per_task": 0.00010676666666666666,
+        "cost_per_correct": null
+      },
+      "sonnet-5.5": {
+        "n": 6,
+        "accuracy": 0.0,
+        "avg_seconds": 1.5933333333333335,
+        "avg_output_tokens": 149.83333333333334,
+        "cost_per_task": 0.0020353333333333334,
+        "cost_per_correct": null
+      },
+      "opus-5.5": {
+        "n": 6,
+        "accuracy": 0.3333333333333333,
+        "avg_seconds": 10.435,
+        "avg_output_tokens": 1290.8333333333333,
+        "cost_per_task": 0.026890666666666663,
+        "cost_per_correct": 0.080672
+      }
+    },
+    "code": {
+      "qwen3-1.7b": {
+        "n": 11,
+        "accuracy": 0.36363636363636365,
+        "avg_seconds": 2.980909090909091,
+        "avg_output_tokens": 171.0,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
+      "haiku-5.5": {
+        "n": 11,
+        "accuracy": 1.0,
+        "avg_seconds": 1.4318181818181819,
+        "avg_output_tokens": 227.54545454545453,
+        "cost_per_task": 0.00012874545454545454,
+        "cost_per_correct": 0.00012874545454545454
+      },
+      "sonnet-5.5": {
+        "n": 11,
+        "accuracy": 1.0,
+        "avg_seconds": 1.9363636363636365,
+        "avg_output_tokens": 253.0909090909091,
+        "cost_per_task": 0.002830363636363636,
+        "cost_per_correct": 0.002830363636363636
+      },
+      "opus-5.5": {
+        "n": 11,
+        "accuracy": 1.0,
+        "avg_seconds": 3.080909090909091,
+        "avg_output_tokens": 324.72727272727275,
+        "cost_per_task": 0.007093454545454545,
+        "cost_per_correct": 0.007093454545454545
+      }
+    },
+    "reasoning": {
+      "qwen3-1.7b": {
+        "n": 12,
+        "accuracy": 0.5,
+        "avg_seconds": 4.383333333333334,
+        "avg_output_tokens": 229.58333333333334,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
+      "haiku-5.5": {
+        "n": 12,
+        "accuracy": 1.0,
+        "avg_seconds": 2.0466666666666664,
+        "avg_output_tokens": 358.1666666666667,
+        "cost_per_task": 0.00019700833333333333,
+        "cost_per_correct": 0.00019700833333333333
+      },
+      "sonnet-5.5": {
+        "n": 12,
+        "accuracy": 1.0,
+        "avg_seconds": 1.7425,
+        "avg_output_tokens": 177.16666666666666,
+        "cost_per_task": 0.002130166666666667,
+        "cost_per_correct": 0.002130166666666667
+      },
+      "opus-5.5": {
+        "n": 12,
+        "accuracy": 1.0,
+        "avg_seconds": 3.0475,
+        "avg_output_tokens": 298.1666666666667,
+        "cost_per_task": 0.006680333333333333,
+        "cost_per_correct": 0.006680333333333333
+      }
+    },
+    "extraction": {
+      "qwen3-1.7b": {
+        "n": 10,
+        "accuracy": 0.6,
+        "avg_seconds": 1.067,
+        "avg_output_tokens": 43.4,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
+      "haiku-5.5": {
+        "n": 10,
+        "accuracy": 1.0,
+        "avg_seconds": 1.309,
+        "avg_output_tokens": 122.7,
+        "cost_per_task": 8.873e-05,
+        "cost_per_correct": 8.873e-05
+      },
+      "sonnet-5.5": {
+        "n": 10,
+        "accuracy": 1.0,
+        "avg_seconds": 1.0070000000000001,
+        "avg_output_tokens": 60.7,
+        "cost_per_task": 0.0011546,
+        "cost_per_correct": 0.0011546
+      },
+      "opus-5.5": {
+        "n": 10,
+        "accuracy": 1.0,
+        "avg_seconds": 1.49,
+        "avg_output_tokens": 98.6,
+        "cost_per_task": 0.0030672,
+        "cost_per_correct": 0.0030672
+      }
+    }
+  },
+  "routers": [
+    {
+      "label": "só Claude",
+      "baseline": "opus-5.5",
+      "choice": {
+        "classification": "haiku-5.5",
+        "extraction": "haiku-5.5",
+        "summary": "opus-5.5",
+        "code": "haiku-5.5",
+        "reasoning": "haiku-5.5"
+      },
+      "baseline_accuracy": 0.9259259259259259,
+      "baseline_cost": 0.365012,
+      "routed_accuracy": 0.9259259259259259,
+      "routed_cost": 0.16628569999999998,
+      "saving": 0.5444377171161496
+    }
+  ],
+  "effort": "medium"
+}

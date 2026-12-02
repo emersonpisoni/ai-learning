@@ -1,0 +1,25 @@
+{
+  "description": "Resumir um texto em no máximo 50 palavras sem perder os fatos-chave.",
+  "system": "Resuma o texto em português em no máximo 50 palavras. Mantenha todos os números importantes, nomes e decisões. Responda somente com o resumo.",
+  "max_words": 50,
+  "items": [
+    {"id": "sum-01",
+     "prompt": "Na reunião de ontem, a diretoria da Ventura Logística analisou o resultado do terceiro trimestre. O faturamento chegou a R$ 4,2 milhões, alta de 18% sobre o mesmo período do ano anterior, puxada principalmente pela nova rota entre Curitiba e Joinville. Apesar do crescimento, a margem caiu de 12% para 9% por causa do aumento do diesel. A diretora financeira, Helena Martins, propôs renegociar os contratos com as transportadoras parceiras até dezembro. A proposta foi aprovada por unanimidade, e a próxima revisão ficou marcada para janeiro.",
+     "facts": [["4,2 milhoes", "4.2 milhoes", "4,2 mi"], ["18%", "18 %"], ["9%", "9 %"], ["diesel", "combustivel"], ["helena"], ["renegoci"], ["dezembro"]]},
+    {"id": "sum-02",
+     "prompt": "O time de produto decidiu adiar o lançamento do aplicativo de entregas, previsto para 5 de maio, para 2 de junho. O motivo são falhas no pagamento por Pix detectadas nos testes com 300 usuários beta: cerca de 7% das transações ficaram presas em 'processando'. O líder técnico, Rafael Souza, estima duas semanas para a correção e mais uma para os testes de regressão. Enquanto isso, o marketing vai manter a campanha de pré-cadastro, que já reúne 12 mil inscritos.",
+     "facts": [["2 de junho", "02/06", "junho"], ["pix"], ["7%", "7 %"], ["rafael"], ["12 mil", "12.000", "12000"]]},
+    {"id": "sum-03",
+     "prompt": "Um estudo com 1.200 desenvolvedores de cinco países mostrou que equipes que fazem revisão de código em até 24 horas entregam funcionalidades 30% mais rápido do que equipes que demoram mais. O efeito foi maior em times pequenos, de até seis pessoas. Por outro lado, revisões feitas com pressa, em menos de 10 minutos para mudanças grandes, estiveram ligadas a duas vezes mais defeitos em produção. Os autores recomendam limitar o tamanho das mudanças a cerca de 400 linhas, para que a revisão seja rápida sem ser superficial.",
+     "facts": [["1.200", "1200"], ["24 horas", "24h", "um dia"], ["30%", "30 %"], ["duas vezes", "2 vezes", "o dobro", "2x"], ["400"]]},
+    {"id": "sum-04",
+     "prompt": "A prefeitura de Pelotas anunciou que a coleta seletiva vai passar a atender todos os bairros a partir de 1º de agosto. Hoje, apenas 40% da cidade é coberta. Para isso, a cidade comprou 8 novos caminhões, num investimento de R$ 6 milhões, e vai contratar 60 agentes de limpeza. O secretário de meio ambiente, Jorge Antunes, disse que a meta é reciclar 25% do lixo doméstico até o fim de 2027, contra 11% atualmente. Moradores poderão consultar os dias de coleta por um aplicativo.",
+     "facts": [["pelotas"], ["agosto"], ["8 novos", "8 caminhoes", "oito"], ["6 milhoes", "6 mi"], ["25%", "25 %"], ["11%", "11 %"]]},
+    {"id": "sum-05",
+     "prompt": "Depois de três meses de testes, a equipe de infraestrutura concluiu a migração do banco de dados principal do PostgreSQL 12 para o PostgreSQL 16. A janela de manutenção durou 47 minutos, abaixo das duas horas previstas. O tempo médio das consultas mais lentas caiu 35%, e o custo mensal com servidores diminuiu R$ 18 mil, graças a uma instância menor. Um incidente com a réplica de leitura de Recife deixou relatórios desatualizados por 3 horas, e a equipe decidiu adicionar um alerta de atraso de replicação.",
+     "facts": [["postgresql 16", "postgres 16", "pg 16", "versao 16", "para 16", "para o 16", "ao 16"], ["47 minutos", "47 min"], ["35%", "35 %"], ["18 mil", "18.000", "18000"], ["alerta"]]},
+    {"id": "sum-06",
+     "prompt": "A cooperativa Vale Verde fechou a safra de café com 52 mil sacas, 15% a menos que no ano passado, por causa da seca de fevereiro. O preço médio, porém, subiu para R$ 1.450 por saca, e a receita total ficou praticamente estável. Em assembleia, os 230 cooperados aprovaram investir R$ 2 milhões em irrigação por gotejamento nos próximos dois anos. A presidente, Lúcia Andrade, também anunciou um acordo de exportação com uma torrefação da Alemanha.",
+     "facts": [["52 mil", "52.000", "52000"], ["15%", "15 %"], ["seca"], ["1.450", "1450"], ["2 milhoes", "2 mi"], ["irrigacao", "gotejamento"], ["alemanha", "alema"]]}
+  ]
+}

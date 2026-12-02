@@ -1,0 +1,9 @@
+[project]
+name = "model-comparison"
+version = "0.1.0"
+description = "Estudo: o melhor modelo nem sempre é a melhor escolha (qualidade x custo por tarefa)"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=1.0",
+    "requests>=2.31",
+]
