@@ -3,8 +3,9 @@
 > **Pergunta:** o Claude Opus é o modelo mais capaz, mas vale a pena usá-lo para tudo?
 >
 > **Resposta curta:** não. Em 4 de 5 tarefas, o **Haiku acertou o mesmo que o Opus (100%)
-> custando 41 vezes menos**. Um roteador que manda cada tarefa ao modelo mais barato capaz de
-> resolvê-la manteve o mesmo acerto e **gastou 54% menos**.
+> custando 41 vezes menos**. Na classificação, um **modelo local de graça (qwen3 8b) também
+> acertou 100%**. Um roteador que manda cada tarefa ao modelo mais barato capaz de resolvê-la
+> **acertou mais que o Opus sozinho (96% contra 93%) e custou 99% menos**.
 
 A ideia central: **cada tarefa tem um nível mínimo de capacidade**. Abaixo dele, o modelo erra;
 acima dele, um modelo mais caro não acerta mais, só custa mais. A pergunta certa não é "qual é o
@@ -16,13 +17,13 @@ melhor modelo?", e sim **"qual é o modelo mais barato que dá conta desta taref
 
 ### Taxa de acerto
 
-| Tarefa | qwen3 1.7b (local) | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
-|---|---:|---:|---:|---:|
-| Classificação de tickets | 67% | **100%** | 100% | 100% |
-| Extração para JSON | 60% | **100%** | 100% | 100% |
-| Código Python | 36% | **100%** | 100% | 100% |
-| Raciocínio com vários passos | 50% | **100%** | 100% | 100% |
-| Resumo em até 50 palavras | 33% | 0% | 0% | 33% |
+| Tarefa | qwen3 1.7b (local) | qwen3 8b (local) | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
+|---|---:|---:|---:|---:|---:|
+| Classificação de tickets | 67% | **100%** | 100% | 100% | 100% |
+| Extração para JSON | 60% | 90% | **100%** | 100% | 100% |
+| Código Python | 36% | 73% | **100%** | 100% | 100% |
+| Raciocínio com vários passos | 50% | 92% | **100%** | 100% | 100% |
+| Resumo em até 50 palavras | 33% | **67%** | 0% | 0% | 33% |
 
 ### Custo por 1.000 tarefas (US$)
 
@@ -40,33 +41,38 @@ Os modelos locais custam US$ 0. O custo deles aparece como tempo e hardware.
 
 ### Tempo médio por resposta e tokens de saída
 
-| Tarefa | qwen3 1.7b | Haiku | Sonnet | Opus |
-|---|---:|---:|---:|---:|
-| Classificação | 0,2 s · 3 tok | 0,8 s · 5 tok | 0,9 s · 5 tok | 0,9 s · 18 tok |
-| Extração | 1,1 s · 43 tok | 1,3 s · 123 tok | 1,0 s · 61 tok | 1,5 s · 99 tok |
-| Resumo | 1,7 s · 83 tok | 1,2 s · 160 tok | 1,6 s · 150 tok | **10,4 s · 1.291 tok** |
-| Código | 3,0 s · 171 tok | 1,4 s · 228 tok | 1,9 s · 253 tok | 3,1 s · 325 tok |
-| Raciocínio | 4,4 s · 230 tok | 2,0 s · 358 tok | 1,7 s · 177 tok | 3,0 s · 298 tok |
+| Tarefa | qwen3 1.7b | qwen3 8b | Haiku | Sonnet | Opus |
+|---|---:|---:|---:|---:|---:|
+| Classificação | 0,2 s · 3 tok | 0,8 s · 3 tok | 0,8 s · 5 tok | 0,9 s · 5 tok | 0,9 s · 18 tok |
+| Extração | 1,1 s · 43 tok | 4,0 s · 48 tok | 1,3 s · 123 tok | 1,0 s · 61 tok | 1,5 s · 99 tok |
+| Resumo | 1,7 s · 83 tok | 7,3 s · 84 tok | 1,2 s · 160 tok | 1,6 s · 150 tok | **10,4 s · 1.291 tok** |
+| Código | 3,0 s · 171 tok | 11,0 s · 142 tok | 1,4 s · 228 tok | 1,9 s · 253 tok | 3,1 s · 325 tok |
+| Raciocínio | 4,4 s · 230 tok | **47,3 s** · 607 tok | 2,0 s · 358 tok | 1,7 s · 177 tok | 3,0 s · 298 tok |
+
+Os locais rodaram num Mac com chip Apple Silicon. O tempo deles depende do hardware.
 
 ### Roteador
 
 O roteador escolhe, para cada tarefa, o modelo mais barato que acerta no máximo 5 pontos a menos
 que o melhor (`report.py` → `route()`).
 
-| Tarefa | Modelo escolhido |
-|---|---|
-| Classificação | Haiku |
-| Extração | Haiku |
-| Código | Haiku |
-| Raciocínio | Haiku |
-| Resumo | Opus |
+| Tarefa | Só modelos Claude | Claude + locais |
+|---|---|---|
+| Classificação | Haiku | **qwen3 8b** (local) |
+| Extração | Haiku | Haiku |
+| Código | Haiku | Haiku |
+| Raciocínio | Haiku | Haiku |
+| Resumo | Opus | **qwen3 8b** (local) |
 
-| Estratégia | Acerto | Custo das 54 tarefas |
-|---|---:|---:|
-| Sempre Opus | 93% | US$ 0,365 |
-| Roteado | **93%** | **US$ 0,166 (−54%)** |
+| Estratégia | Acerto | Custo das 54 tarefas | Economia |
+|---|---:|---:|---:|
+| Sempre Opus | 93% | US$ 0,365 | — |
+| Roteado, só Claude | 93% | US$ 0,166 | 54% |
+| **Roteado, Claude + locais** | **96%** | **US$ 0,005** | **99%** |
 
-Sem a tarefa de resumo, todas as tarefas vão para o Haiku e a economia passa de 95%.
+O roteador com modelos locais **acertou mais que o Opus sozinho**. O qwen3 8b foi o modelo que
+melhor respeitou o limite de palavras do resumo. Repare que o custo zero do local esconde outro
+custo: tempo e hardware próprios.
 
 ---
 
@@ -75,8 +81,13 @@ Sem a tarefa de resumo, todas as tarefas vão para o Haiku e a economia passa de
 1. **Pagar mais não aumentou o acerto.** Em classificação, extração, código e raciocínio, Haiku,
    Sonnet e Opus acertaram todos os casos. Usar sempre o Opus seria pagar 41 vezes mais pelo
    mesmo resultado.
-2. **Existe um nível mínimo de capacidade, e o modelo local de 1.7b fica abaixo dele.** Ele é de
-   graça e rápido, mas errou de 33% a 64% dos casos. Um modelo barato que erra não é barato.
+2. **Existe um nível mínimo de capacidade, e ele muda de tarefa para tarefa.**
+   - **O qwen3 1.7b fica abaixo do nível em todas as tarefas.** É de graça e rápido, mas errou
+     de 33% a 64% dos casos. Um modelo barato que erra não é barato.
+   - **O qwen3 8b passa do nível na classificação**, com 100%, de graça e em 0,8 s.
+   - **No código e no raciocínio, o 8b fica abaixo do nível.** Errou a calculadora de expressões
+     e a ordenação topológica, e no raciocínio levou 47 s por resposta, contra 2 s do Haiku.
+     Nesses casos, o custo dele deixa de ser dinheiro e passa a ser tempo.
 3. **O modelo mais caro pode gastar muito mais tokens sem necessidade.** No resumo, o Opus "pensou"
    antes de responder: usou 8 vezes mais tokens que o Haiku, ficou cerca de 250 vezes mais caro e
    10 vezes mais lento. Esses tokens de raciocínio também são cobrados.
@@ -104,8 +115,9 @@ Sem a tarefa de resumo, todas as tarefas vão para o Haiku e a economia passa de
   paga, o próximo passo é usar problemas mais difíceis: código com várias funções, raciocínio
   longo, ambiguidade.
 - **Textos fictícios e em português.** Com dados reais, o resultado pode ser outro.
-- **qwen3 4b e 8b ficaram de fora desta versão.** A rodada local não terminou a tempo. Os
-  modelos pequenos às vezes entram em loop, repetindo texto até o limite de 4.096 tokens.
+- **O qwen3 4b ainda não está nos resultados.** A rodada dele está em andamento. Os modelos
+  pequenos às vezes entram em loop, repetindo texto até o limite de 4.096 tokens, o que deixa a
+  rodada lenta.
 - O estudo inteiro custou menos de US$ 1 na API.
 
 ---

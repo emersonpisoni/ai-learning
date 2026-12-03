@@ -9,6 +9,14 @@
         "cost_per_task": 0.0,
         "cost_per_correct": 0.0
       },
+      "qwen3-8b": {
+        "n": 15,
+        "accuracy": 1.0,
+        "avg_seconds": 0.8266666666666667,
+        "avg_output_tokens": 3.466666666666667,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
       "haiku-5.5": {
         "n": 15,
         "accuracy": 1.0,
@@ -40,6 +48,14 @@
         "accuracy": 0.3333333333333333,
         "avg_seconds": 1.6633333333333333,
         "avg_output_tokens": 83.0,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
+      "qwen3-8b": {
+        "n": 6,
+        "accuracy": 0.6666666666666666,
+        "avg_seconds": 7.338333333333334,
+        "avg_output_tokens": 84.16666666666667,
         "cost_per_task": 0.0,
         "cost_per_correct": 0.0
       },
@@ -77,6 +93,14 @@
         "cost_per_task": 0.0,
         "cost_per_correct": 0.0
       },
+      "qwen3-8b": {
+        "n": 11,
+        "accuracy": 0.7272727272727273,
+        "avg_seconds": 11.02818181818182,
+        "avg_output_tokens": 141.54545454545453,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
       "haiku-5.5": {
         "n": 11,
         "accuracy": 1.0,
@@ -111,6 +135,14 @@
         "cost_per_task": 0.0,
         "cost_per_correct": 0.0
       },
+      "qwen3-8b": {
+        "n": 12,
+        "accuracy": 0.9166666666666666,
+        "avg_seconds": 47.26916666666667,
+        "avg_output_tokens": 607.25,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
       "haiku-5.5": {
         "n": 12,
         "accuracy": 1.0,
@@ -142,6 +174,14 @@
         "accuracy": 0.6,
         "avg_seconds": 1.067,
         "avg_output_tokens": 43.4,
+        "cost_per_task": 0.0,
+        "cost_per_correct": 0.0
+      },
+      "qwen3-8b": {
+        "n": 10,
+        "accuracy": 0.9,
+        "avg_seconds": 3.9799999999999995,
+        "avg_output_tokens": 48.0,
         "cost_per_task": 0.0,
         "cost_per_correct": 0.0
       },
@@ -187,6 +227,22 @@
       "routed_accuracy": 0.9259259259259259,
       "routed_cost": 0.16628569999999998,
       "saving": 0.5444377171161496
+    },
+    {
+      "label": "Claude + locais",
+      "baseline": "opus-5.5",
+      "choice": {
+        "classification": "qwen3-8b",
+        "extraction": "haiku-5.5",
+        "summary": "qwen3-8b",
+        "code": "haiku-5.5",
+        "reasoning": "haiku-5.5"
+      },
+      "baseline_accuracy": 0.9259259259259259,
+      "baseline_cost": 0.365012,
+      "routed_accuracy": 0.9629629629629629,
+      "routed_cost": 0.0046676,
+      "saving": 0.9872124752062946
     }
   ],
   "effort": "medium"

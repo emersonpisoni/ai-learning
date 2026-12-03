@@ -82,7 +82,9 @@ def print_task_tables(stats: dict) -> None:
 
 
 def print_router(stats: dict, candidates: list[str], baseline: str, label: str) -> dict | None:
-    if not all(any(m in stats[t] for t in stats) for m in candidates + [baseline]):
+    present = {m for t in stats for m in stats[t]}
+    candidates = [m for m in candidates if m in present]  # só modelos que já têm resultado
+    if baseline not in present:
         return None
     choice = route(stats, candidates)
     tasks = [t for t in choice if baseline in stats[t]]
