@@ -39,6 +39,23 @@ melhor modelo?", e sim **"qual é o modelo mais barato que dá conta desta taref
 
 Os modelos locais custam US$ 0. O custo deles aparece como tempo e hardware.
 
+### Custo por acerto
+
+O custo por chamada não basta: quando um modelo erra, você **paga pela resposta errada também**.
+A métrica que importa é **quanto custa obter uma resposta certa**. A explicação completa do cálculo
+está em [Como o custo por acerto é calculado](#como-o-custo-por-acerto-é-calculado).
+
+| Tarefa | Haiku | Sonnet | Opus |
+|---|---:|---:|---:|
+| Classificação | 15/15 · US$ 0,02 | 15/15 · US$ 0,37 | 15/15 · US$ 0,99 |
+| Extração | 10/10 · US$ 0,09 | 10/10 · US$ 1,15 | 10/10 · US$ 3,07 |
+| Código | 11/11 · US$ 0,13 | 11/11 · US$ 2,83 | 11/11 · US$ 7,09 |
+| Raciocínio | 12/12 · US$ 0,20 | 12/12 · US$ 2,13 | 12/12 · US$ 6,68 |
+| Resumo | 0/6 · — | 0/6 · — | 2/6 · **US$ 80,67** |
+
+Cada célula mostra acertos/casos · custo por 1.000 respostas **certas**. "—" significa nenhum acerto:
+o modelo gastou e não entregou nenhuma resposta aprovada.
+
 ### Tempo médio por resposta e tokens de saída
 
 | Tarefa | qwen3 1.7b | qwen3 8b | Haiku | Sonnet | Opus |
@@ -94,6 +111,99 @@ custo: tempo e hardware próprios.
 4. **Modelos maiores não seguem melhor instruções simples.** Os três modelos Claude mantiveram os
    fatos dos resumos, mas passaram do limite de 50 palavras (o Opus por pouco, com 51–53; o Haiku
    por muito, com até 73). O qwen3 respeitou o limite com mais frequência.
+
+## O que conta como acerto
+
+Cada caso é **certo ou errado, sem meio-termo**: não há nota parcial. A correção é automática
+(`graders.py`) e a regra é a mesma para todos os modelos.
+
+| Tarefa | É acerto quando... | É erro quando... |
+|---|---|---|
+| **Classificação** | a resposta cita **exatamente uma** categoria, e é a esperada. Maiúsculas e acentos não importam ("Dúvida" = "duvida") | cita a categoria errada, mais de uma ("bug ou dúvida") ou nenhuma |
+| **Extração** | o JSON é válido e **os 4 campos** batem: `cliente` e `cidade` iguais (ignorando maiúsculas e acentos), `data` exatamente no formato AAAA-MM-DD e `valor` com diferença de no máximo R$ 0,01 | o JSON está quebrado ou **qualquer** campo está errado. Acertar 3 de 4 campos ainda é erro |
+| **Resumo** | **todos** os fatos-chave aparecem (aceitando sinônimos, como "18%" ou "dezoito por cento") **e** o texto tem até 50 palavras | falta um fato **ou** passa de 50 palavras. Um resumo perfeito com 51 palavras é erro |
+| **Código** | a função passa em **todos** os testes unitários, rodando de verdade, e não usa o que é proibido (`eval` na calculadora) | falha em qualquer teste, dá erro, passa de 10 s ou usa algo proibido |
+| **Raciocínio** | a última linha `RESPOSTA:` traz o valor exato. Números aceitam formatos brasileiros ("0,50" = 0.5); palavras são comparadas inteiras ("Ana") | o valor está errado ou falta a linha `RESPOSTA:` |
+
+Além disso:
+- **Recusa do modelo conta como erro.** Se o Claude recusar responder (`stop_reason: refusal`), o caso
+  é registrado como errado. Não aconteceu nenhuma vez neste estudo.
+- **Falha técnica não conta.** Erros de rede ou da API não são acerto nem erro: o caso é descartado e
+  rodado de novo, para o modelo não ser punido por uma falha que não é dele.
+
+## Como o custo por acerto é calculado
+
+### Passo 1: custo de uma chamada
+
+Cada chamada consome tokens de entrada (o prompt enviado) e de saída (o que o modelo gera,
+**incluindo o raciocínio interno**, que não aparece na resposta mas é cobrado). Cada tipo tem um
+preço, em US$ por 1 milhão de tokens:
+
+```
+custo da chamada = (tokens_entrada × preço_entrada + tokens_saída × preço_saída) ÷ 1.000.000
+```
+
+Exemplo real, a tarefa de **código** (média por chamada):
+
+| | Tokens de entrada | Tokens de saída | Cálculo | Custo por chamada |
+|---|---:|---:|---|---:|
+| Haiku | 150 | 228 | (150 × 0,10 + 228 × 0,50) ÷ 1M = (15 + 114) ÷ 1M | US$ 0,000129 |
+| Opus | 150 | 325 | (150 × 4,00 + 325 × 20,00) ÷ 1M = (600 + 6.500) ÷ 1M | US$ 0,0071 |
+
+O Opus custa **55 vezes mais** por chamada, e 92% desse custo vem da saída.
+
+### Passo 2: somar as chamadas da tarefa
+
+`run.py` grava o custo de cada chamada (`cost_usd`) e `report.py` soma por tarefa e modelo.
+No código foram 11 chamadas:
+
+| | Custo total |
+|---|---:|
+| Haiku | 11 × US$ 0,000129 = **US$ 0,0014** |
+| Opus | 11 × US$ 0,0071 = **US$ 0,0780** |
+
+### Passo 3: dividir pelos acertos
+
+```
+custo por acerto = custo total ÷ número de acertos
+                 = custo por chamada ÷ taxa de acerto
+```
+
+| | Custo total | Acertos | Custo por acerto |
+|---|---:|---:|---:|
+| Haiku | US$ 0,0014 | 11 de 11 | **US$ 0,000129** |
+| Opus | US$ 0,0780 | 11 de 11 | **US$ 0,0071** |
+
+Os dois acertaram tudo, então o custo por acerto é igual ao custo por chamada. **Cada resposta certa
+do Opus custou 55 vezes mais, e a resposta certa era a mesma.**
+
+### Quando o modelo erra, o custo por acerto sobe
+
+A tarefa de **resumo** mostra o efeito dos erros:
+
+| | Custo por chamada | Acertos | Custo por acerto |
+|---|---:|---:|---:|
+| Opus | US$ 0,0269 | 2 de 6 (33%) | 0,0269 ÷ 0,33 = **US$ 0,0807** |
+| Haiku | US$ 0,0001 | 0 de 6 | **não existe** |
+| Sonnet | US$ 0,0020 | 0 de 6 | **não existe** |
+
+- **Cada resumo aprovado do Opus custou o preço de 3 chamadas**, porque ele também pagou pelos 4
+  reprovados.
+- **O Haiku e o Sonnet gastaram e não entregaram nenhum resumo aprovado.** O custo por acerto deles
+  não existe: barato por chamada, mas sem resultado.
+- **O qwen3 8b acertou 4 de 6 resumos, de graça.** Foi o melhor nessa tarefa.
+
+### O que isso mostra
+
+- **O mais caro nem sempre é o melhor.** Em 4 tarefas, o Opus acertou o mesmo que o Haiku, e cada
+  acerto custou de 34 a 55 vezes mais.
+- **O mais barato também nem sempre é o melhor.** No resumo, o Haiku foi o mais barato por chamada e
+  não entregou nenhum acerto.
+- **Só os dois números juntos, custo e acerto, decidem.**
+
+A métrica conta só o que se paga à API. Na prática, um erro também tem um custo de negócio
+(retrabalho, cliente insatisfeito). Quando errar é caro, pode valer pagar mais por um modelo que erra
+menos; quando errar é barato e fácil de corrigir, o modelo barato ganha com folga.
 
 ## O que aprendi
 
