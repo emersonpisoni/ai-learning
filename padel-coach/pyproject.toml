@@ -1,0 +1,11 @@
+[project]
+name = "padel-coach"
+version = "0.1.0"
+description = "Agente que recomenda raquetes de padel: estudo de agentes, tool use e MCP"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=1.0",
+    "mcp>=2.3.0",
+    "numpy>=1.26",
+    "requests>=2.31",
+]

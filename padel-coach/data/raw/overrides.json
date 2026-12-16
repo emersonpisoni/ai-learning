@@ -1,0 +1,30 @@
+{
+  "_comment": "Dados de fontes oficiais ou de lojas que completam ou adicionam raquetes. Cada entrada cita a fonte. Lido em 2026-12-16.",
+  "enrich": {
+    "head-extreme-pro-2026": {
+      "core": "Power Foam", "face": "UD Carbon", "balance_mm": 270, "roughness": "Extreme Spin",
+      "source": "https://www.head.com/en/product/extreme-pro-2026-223126"
+    },
+    "head-radical-motion-2026": {
+      "core": "Control Foam", "roughness": "sem rugosidade",
+      "source": "https://www.head.com/product/radical-motion-2026-222046"
+    },
+    "nox-at10-genius-18k-2026": {
+      "core": "MLD Black EVA",
+      "source": "https://justpadel.com/en/blogs/blog/the-new-nox-padel-racket-collection-2026-which-model-is-right-for-you"
+    }
+  },
+  "add": [
+    {
+      "brand": "Kuikma", "model": "PR 990 Hybrid Soft", "year": 2026,
+      "shape": "Drop", "weight_g": 362, "balance": "medium", "stiffness": null,
+      "hardness": "macia", "level": "Intermediate", "profile": "Hybrid",
+      "face": "12K carbono + fibra de vidro", "core": "EVA macia",
+      "notes": "Marca da Decathlon, fácil de achar no Brasil. Formato 'híbrido' na loja, mapeado para lágrima. Rigidez numérica não publicada; dureza vem da descrição 'soft EVA'.",
+      "source": "https://decathlon.ae/collections/padel/products/adult-padel-racket-pr-990-hybrid-soft-luca-sainz"
+    }
+  ],
+  "exclude": {
+    "head-coello-junior-2026": "raquete infantil (310 g), fora do público do catálogo"
+  }
+}

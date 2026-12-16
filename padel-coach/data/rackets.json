@@ -1,0 +1,3823 @@
+[
+  {
+    "id": "adidas-arrow-hit-carbon-2026",
+    "brand": "Adidas",
+    "model": "Arrow HIT Carbon",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "intermediario",
+    "profile": "ofensivo",
+    "face": "carbon",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/adidas-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "adidas-arrow-hit-carbon-ctrl-2026",
+    "brand": "Adidas",
+    "model": "Arrow Hit Carbon CTRL",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 50,
+    "hardness": "media",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": "carbon",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/adidas-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "adidas-arrow-hit-light-2026",
+    "brand": "Adidas",
+    "model": "Arrow Hit Light",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 350,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/adidas-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "adidas-cross-it-light-2026",
+    "brand": "Adidas",
+    "model": "Cross IT Light",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 352,
+    "balance": "baixo",
+    "balance_mm": null,
+    "stiffness": 50,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "Carbon Aluminized",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/adidas-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "adidas-metalbone-2026",
+    "brand": "Adidas",
+    "model": "Metalbone",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 353,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 50,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/adidas-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "adidas-metalbone-carbon-2026",
+    "brand": "Adidas",
+    "model": "Metalbone Carbon",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "carbon",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/adidas-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "adidas-metalbone-carbon-ctrl-2026",
+    "brand": "Adidas",
+    "model": "Metalbone Carbon CTRL",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": "carbon",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/adidas-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "adidas-metalbone-control-2026",
+    "brand": "Adidas",
+    "model": "Metalbone Control",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 352,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/adidas-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "adidas-metalbone-hrd-2026",
+    "brand": "Adidas",
+    "model": "Metalbone HRD",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 356,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 80,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": "HRD foam",
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/adidas-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-air-veron-2026",
+    "brand": "Babolat",
+    "model": "Air Veron",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 40,
+    "hardness": "macia",
+    "level": "intermediario",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-air-vertuo-2026",
+    "brand": "Babolat",
+    "model": "Air Vertuo",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 345,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 30,
+    "hardness": "macia",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": "fiberglass",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-air-viper-2026",
+    "brand": "Babolat",
+    "model": "Air Viper",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": "16K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-counter-veron-2026",
+    "brand": "Babolat",
+    "model": "Counter Veron",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 35,
+    "hardness": "macia",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": "Carbonflex",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-counter-vertuo-2026",
+    "brand": "Babolat",
+    "model": "Counter Vertuo",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 352,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 30,
+    "hardness": "macia",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": "fiberglass",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-counter-viper-2026",
+    "brand": "Babolat",
+    "model": "Counter Viper",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "3K",
+    "core": "X-EVA",
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": [
+      "redonda com balanço alto (redonda costuma ter balanço baixo)"
+    ]
+  },
+  {
+    "id": "babolat-technical-veron-3-0-2026",
+    "brand": "Babolat",
+    "model": "Technical Veron 3.0",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 362,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "Carbonflex",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-technical-veron-juan-lebron-3-1-2027",
+    "brand": "Babolat",
+    "model": "Technical Veron Juan Lebrón 3.1",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 360,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "intermediario",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-technical-viper-3-0-2026",
+    "brand": "Babolat",
+    "model": "Technical Viper 3.0",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 80,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "3K",
+    "core": "X-EVA",
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-technical-viper-soft-3-0-2026",
+    "brand": "Babolat",
+    "model": "Technical Viper Soft 3.0",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-viper-juan-lebron-3-0-2026",
+    "brand": "Babolat",
+    "model": "Viper Juan Lebron 3.0",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 369,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 80,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-viper-juan-lebron-3-1-2027",
+    "brand": "Babolat",
+    "model": "Viper Juan Lebrón 3.1",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 80,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-viper-soft-juan-lebron-3-0-2026",
+    "brand": "Babolat",
+    "model": "Viper Soft Juan Lebron 3.0",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 363,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "babolat-viper-soft-juan-lebron-3-1-2027",
+    "brand": "Babolat",
+    "model": "Viper Soft Juan Lebrón 3.1",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/babolat-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-elite-02-2027",
+    "brand": "Bullpadel",
+    "model": "Elite 02",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 50,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-flow-2027",
+    "brand": "Bullpadel",
+    "model": "Flow",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 355,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 50,
+    "hardness": "media",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-flow-legend-2026",
+    "brand": "Bullpadel",
+    "model": "Flow Legend",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-hack-04-2026",
+    "brand": "Bullpadel",
+    "model": "Hack 04",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-hack-05-2027",
+    "brand": "Bullpadel",
+    "model": "Hack 05",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-hack-05-comfort-2027",
+    "brand": "Bullpadel",
+    "model": "Hack 05 Comfort",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "intermediario",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-hack-05-hybrid-2027",
+    "brand": "Bullpadel",
+    "model": "Hack 05 Hybrid",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 370,
+    "balance": "baixo",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-icon-2027",
+    "brand": "Bullpadel",
+    "model": "Icon",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 372,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-ionic-control-2026",
+    "brand": "Bullpadel",
+    "model": "Ionic Control",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 370,
+    "balance": "baixo",
+    "balance_mm": null,
+    "stiffness": 40,
+    "hardness": "macia",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-ionic-light-2026",
+    "brand": "Bullpadel",
+    "model": "Ionic Light",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-ionic-power-2026",
+    "brand": "Bullpadel",
+    "model": "Ionic Power",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 50,
+    "hardness": "media",
+    "level": "intermediario",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-neuron-2027",
+    "brand": "Bullpadel",
+    "model": "Neuron",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 370,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-neuron-02-2026",
+    "brand": "Bullpadel",
+    "model": "Neuron 02",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-neuron-02-edge-2026",
+    "brand": "Bullpadel",
+    "model": "Neuron 02 Edge",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-neuron-02-edge-2027",
+    "brand": "Bullpadel",
+    "model": "Neuron 02 Edge",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 80,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-neuron-02-edge-comfort-2027",
+    "brand": "Bullpadel",
+    "model": "Neuron 02 Edge Comfort",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-pearl-2026",
+    "brand": "Bullpadel",
+    "model": "Pearl",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 360,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-pearl-2027",
+    "brand": "Bullpadel",
+    "model": "Pearl",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 352,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-vertex-05-2026",
+    "brand": "Bullpadel",
+    "model": "Vertex 05",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "baixo",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": [
+      "diamante com balanço baixo (diamante costuma ter balanço alto)"
+    ]
+  },
+  {
+    "id": "bullpadel-vertex-05-2027",
+    "brand": "Bullpadel",
+    "model": "Vertex 05",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-vertex-05-geo-2026",
+    "brand": "Bullpadel",
+    "model": "Vertex 05 Geo",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-vertex-05-geo-2027",
+    "brand": "Bullpadel",
+    "model": "Vertex 05 Geo",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-vertex-05-hybrid-2027",
+    "brand": "Bullpadel",
+    "model": "Vertex 05 Hybrid",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-vertex-05-w-2026",
+    "brand": "Bullpadel",
+    "model": "Vertex 05 W",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 355,
+    "balance": "baixo",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": [
+      "diamante com balanço baixo (diamante costuma ter balanço alto)"
+    ]
+  },
+  {
+    "id": "bullpadel-vertex-05-w-2027",
+    "brand": "Bullpadel",
+    "model": "Vertex 05 W",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 50,
+    "hardness": "media",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-wonder-2026",
+    "brand": "Bullpadel",
+    "model": "Wonder",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 40,
+    "hardness": "macia",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-wonder-2027",
+    "brand": "Bullpadel",
+    "model": "Wonder",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 355,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-xplo-2026",
+    "brand": "Bullpadel",
+    "model": "Xplo",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 80,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-xplo-2027",
+    "brand": "Bullpadel",
+    "model": "XPLO",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-xplo-02-comfort-2027",
+    "brand": "Bullpadel",
+    "model": "XPLO 02 Comfort",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "bullpadel-xplo-cmf-2026",
+    "brand": "Bullpadel",
+    "model": "Xplo CMF",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/bullpadel-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-axion-attack-2-0-2026",
+    "brand": "Drop Shot",
+    "model": "Axion Attack 2.0",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-axion-attack-soft-2026",
+    "brand": "Drop Shot",
+    "model": "Axion Attack Soft",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-canyon-pro-attack-2-0-2026",
+    "brand": "Drop Shot",
+    "model": "Canyon Pro Attack 2.0",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-canyon-pro-attack-soft-2026",
+    "brand": "Drop Shot",
+    "model": "Canyon Pro Attack Soft",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-conqueror-attack-2-0-2026",
+    "brand": "Drop Shot",
+    "model": "Conqueror Attack 2.0",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 367,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-cyber-attack-2026",
+    "brand": "Drop Shot",
+    "model": "Cyber Attack",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-explorer-pro-attack-2-0-2026",
+    "brand": "Drop Shot",
+    "model": "Explorer Pro Attack 2.0",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-explorer-pro-attack-soft-2026",
+    "brand": "Drop Shot",
+    "model": "Explorer Pro Attack Soft",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 35,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-flame-soft-2026",
+    "brand": "Drop Shot",
+    "model": "Flame Soft",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 40,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-furia-attack-2-0-2026",
+    "brand": "Drop Shot",
+    "model": "Furia Attack 2.0",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 367,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "drop-shot-prime-attack-2026",
+    "brand": "Drop Shot",
+    "model": "Prime Attack",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/drop-shot-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-coello-motion-2026",
+    "brand": "Head",
+    "model": "Coello Motion",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 360,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-coello-pro-2026",
+    "brand": "Head",
+    "model": "Coello Pro",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-coello-team-2026",
+    "brand": "Head",
+    "model": "Coello Team",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-extreme-motion-2025",
+    "brand": "Head",
+    "model": "Extreme Motion",
+    "year": 2025,
+    "shape": "diamante",
+    "weight_g": 364,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 62,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-extreme-motion-2026",
+    "brand": "Head",
+    "model": "Extreme Motion",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 360,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-extreme-one-2025",
+    "brand": "Head",
+    "model": "Extreme One",
+    "year": 2025,
+    "shape": "diamante",
+    "weight_g": 350,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-extreme-pro-2025",
+    "brand": "Head",
+    "model": "Extreme Pro",
+    "year": 2025,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 75,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-extreme-pro-2026",
+    "brand": "Head",
+    "model": "Extreme Pro",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "alto",
+    "balance_mm": 270,
+    "stiffness": 75,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "UD Carbon",
+    "core": "Power Foam",
+    "roughness": "Extreme Spin",
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/",
+      "https://www.head.com/en/product/extreme-pro-2026-223126"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-radical-motion-2026",
+    "brand": "Head",
+    "model": "Radical Motion",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": "Control Foam",
+    "roughness": "sem rugosidade",
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/",
+      "https://www.head.com/product/radical-motion-2026-222046"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-radical-pro-2026",
+    "brand": "Head",
+    "model": "Radical Pro",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "head-radical-team-light-2026",
+    "brand": "Head",
+    "model": "Radical Team Light",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 340,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 40,
+    "hardness": "macia",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/head-padel-rackets/"
+    ],
+    "quality_warnings": [
+      "redonda com balanço alto (redonda costuma ter balanço baixo)"
+    ]
+  },
+  {
+    "id": "kuikma-pr-990-hybrid-soft-2026",
+    "brand": "Kuikma",
+    "model": "PR 990 Hybrid Soft",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 362,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": null,
+    "hardness": "macia",
+    "level": "intermediario",
+    "profile": "hibrido",
+    "face": "12K carbono + fibra de vidro",
+    "core": "EVA macia",
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": "Marca da Decathlon, fácil de achar no Brasil. Formato 'híbrido' na loja, mapeado para lágrima. Rigidez numérica não publicada; dureza vem da descrição 'soft EVA'.",
+    "sources": [
+      "https://decathlon.ae/collections/padel/products/adult-padel-racket-pr-990-hybrid-soft-luca-sainz"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-at10-12k-lite-2026",
+    "brand": "NOX",
+    "model": "AT10 12K Lite",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 360,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "iniciante",
+    "profile": "hibrido",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": [
+      "dura indicada para iniciante"
+    ]
+  },
+  {
+    "id": "nox-at10-genius-12k-2026",
+    "brand": "NOX",
+    "model": "AT10 Genius 12K",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-at10-genius-18k-2026",
+    "brand": "NOX",
+    "model": "AT10 Genius 18K",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": "18K",
+    "core": "MLD Black EVA",
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/",
+      "https://justpadel.com/en/blogs/blog/the-new-nox-padel-racket-collection-2026-which-model-is-right-for-you"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-at10-genius-attack-12k-alum-xtrem-2026",
+    "brand": "NOX",
+    "model": "AT10 Genius Attack 12K Alum Xtrem",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 75,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "12K Alum",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-at10-genius-attack-18k-2026",
+    "brand": "NOX",
+    "model": "AT10 Genius Attack 18K",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "18K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-ea10-ventus-attack-12k-xtrem-2026",
+    "brand": "NOX",
+    "model": "EA10 Ventus Attack 12K Xtrem",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-ea10-ventus-hybrid-12k-xtrem-2026",
+    "brand": "NOX",
+    "model": "EA10 Ventus Hybrid 12K Xtrem",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 354,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-equation-hard-advanced-2026",
+    "brand": "NOX",
+    "model": "Equation Hard Advanced",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 360,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-equation-soft-advanced-2026",
+    "brand": "NOX",
+    "model": "Equation Soft Advanced",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 35,
+    "hardness": "macia",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-future-attack-12k-2026",
+    "brand": "NOX",
+    "model": "Future Attack 12K",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-future-control-12k-2026",
+    "brand": "NOX",
+    "model": "Future Control 12K",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 368,
+    "balance": "baixo",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-future-hybrid-12k-2025",
+    "brand": "NOX",
+    "model": "Future Hybrid 12K",
+    "year": 2025,
+    "shape": "lagrima",
+    "weight_g": 367,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-genius-12k-alum-xtrem-by-agustin-tapia-2027",
+    "brand": "NOX",
+    "model": "Genius 12K Alum Xtrem by Agustín Tapia",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "12K Alum",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-genius-12k-alum-xtrem-lite-by-agustin-tapia-2027",
+    "brand": "NOX",
+    "model": "Genius 12K Alum Xtrem Lite by Agustín Tapia",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 355,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "12K Alum",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-genius-18k-alum-by-agustin-tapia-2027",
+    "brand": "NOX",
+    "model": "Genius 18K Alum by Agustín Tapia",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "18K Alum",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-genius-attack-12k-alum-xtrem-by-agustin-tapia-2027",
+    "brand": "NOX",
+    "model": "Genius Attack 12K Alum Xtrem by Agustín Tapia",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "12K Alum",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-genius-attack-18k-alum-by-agustin-tapia-2027",
+    "brand": "NOX",
+    "model": "Genius Attack 18K Alum by Agustín Tapia",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "18K Alum",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-ml10-ventus-control-3k-2026",
+    "brand": "NOX",
+    "model": "ML10 Ventus Control 3K",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 40,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "3K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-nerbo-12k-2026",
+    "brand": "NOX",
+    "model": "Nerbo + 12K",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 356,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-nextgen-pro-attack-3k-2026",
+    "brand": "NOX",
+    "model": "NextGen Pro Attack 3K",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 363,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "3K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-pro-cup-hard-by-agustin-tapia-2027",
+    "brand": "NOX",
+    "model": "Pro Cup Hard by Agustín Tapia",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-pro-cup-soft-by-agustin-tapia-2027",
+    "brand": "NOX",
+    "model": "Pro Cup Soft by Agustín Tapia",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-ventus-attack-12k-xtrem-by-aimar-goni-2027",
+    "brand": "NOX",
+    "model": "Ventus Attack 12K Xtrem by Aimar Goñi",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 368,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-ventus-control-3k-by-miguel-lamperti-2027",
+    "brand": "NOX",
+    "model": "Ventus Control 3K by Miguel Lamperti",
+    "year": 2027,
+    "shape": "redonda",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "3K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-ventus-hybrid-12k-lite-2026",
+    "brand": "NOX",
+    "model": "Ventus Hybrid 12K Lite",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 360,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "iniciante",
+    "profile": "hibrido",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-ventus-hybrid-12k-lite-2027",
+    "brand": "NOX",
+    "model": "Ventus Hybrid 12K Lite",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 355,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-ventus-hybrid-12k-xtrem-by-edu-alonso-2027",
+    "brand": "NOX",
+    "model": "Ventus Hybrid 12K Xtrem by Edu Alonso",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "baixo",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "nox-vk10-ventus-control-12k-2026",
+    "brand": "NOX",
+    "model": "VK10 Ventus Control 12K",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 368,
+    "balance": "baixo",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": "12K",
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/nox-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "siux-diablo-elite-2026",
+    "brand": "Siux",
+    "model": "Diablo Elite",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 50,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/siux-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "siux-diablo-pro-2026",
+    "brand": "Siux",
+    "model": "Diablo Pro",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/siux-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "siux-electra-elite-2026",
+    "brand": "Siux",
+    "model": "Electra Elite",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/siux-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "siux-electra-pro-2026",
+    "brand": "Siux",
+    "model": "Electra Pro",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 362,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/siux-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "siux-fenix-elite-2026",
+    "brand": "Siux",
+    "model": "Fenix Elite",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/siux-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "siux-fenix-pro-2026",
+    "brand": "Siux",
+    "model": "Fenix Pro",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 358,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/siux-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "siux-gea-2026",
+    "brand": "Siux",
+    "model": "Gea",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 365,
+    "balance": "baixo",
+    "balance_mm": null,
+    "stiffness": 40,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/siux-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "siux-pegasus-elite-2026",
+    "brand": "Siux",
+    "model": "Pegasus Elite",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/siux-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "siux-valkiria-pro-2026",
+    "brand": "Siux",
+    "model": "Valkiria Pro",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 350,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/siux-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-astrum-2026",
+    "brand": "StarVie",
+    "model": "Astrum+",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 368,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-astrum-black-2027",
+    "brand": "StarVie",
+    "model": "Astrum+ Black",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 360,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-black-titan-blue-2027",
+    "brand": "StarVie",
+    "model": "Black Titan Blue",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 360,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 75,
+    "hardness": "dura",
+    "level": "intermediario",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-blacktitan-2026",
+    "brand": "StarVie",
+    "model": "BlackTitan",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 367,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 80,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-eternal-2027",
+    "brand": "StarVie",
+    "model": "Eternal",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 360,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-metheora-2027",
+    "brand": "StarVie",
+    "model": "Metheora+",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 360,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-raptor-2026",
+    "brand": "StarVie",
+    "model": "Raptor+",
+    "year": 2026,
+    "shape": "lagrima",
+    "weight_g": 358,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-raptor-2027",
+    "brand": "StarVie",
+    "model": "Raptor+",
+    "year": 2027,
+    "shape": "lagrima",
+    "weight_g": 362,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "iniciante",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-triton-balance-2026",
+    "brand": "StarVie",
+    "model": "Triton Balance+",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 358,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-triton-balance-2027",
+    "brand": "StarVie",
+    "model": "Triton Balance+",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 358,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "intermediario",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-triton-power-2026",
+    "brand": "StarVie",
+    "model": "Triton Power+",
+    "year": 2026,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 75,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-triton-power-2027",
+    "brand": "StarVie",
+    "model": "Triton Power+",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 358,
+    "balance": "alto",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "intermediario",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "starvie-triton-t-one-2027",
+    "brand": "StarVie",
+    "model": "Triton T-One",
+    "year": 2027,
+    "shape": "diamante",
+    "weight_g": 356,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 55,
+    "hardness": "media",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/starvie-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "wilson-bela-ls-v3-2025",
+    "brand": "Wilson",
+    "model": "Bela LS V3",
+    "year": 2025,
+    "shape": "lagrima",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 40,
+    "hardness": "macia",
+    "level": "intermediario",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "intermediaria",
+      "min_brl": 1000,
+      "max_brl": 1800,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/wilson-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "wilson-bela-pro-v3-2025",
+    "brand": "Wilson",
+    "model": "Bela Pro V3",
+    "year": 2025,
+    "shape": "lagrima",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/wilson-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "wilson-bela-v3-2025",
+    "brand": "Wilson",
+    "model": "Bela V3",
+    "year": 2025,
+    "shape": "lagrima",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 60,
+    "hardness": "media",
+    "level": "avancado",
+    "profile": "hibrido",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/wilson-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "wilson-defy-ls-v1-2025",
+    "brand": "Wilson",
+    "model": "Defy LS V1",
+    "year": 2025,
+    "shape": "diamante",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/wilson-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "wilson-defy-pro-v1-2025",
+    "brand": "Wilson",
+    "model": "Defy Pro V1",
+    "year": 2025,
+    "shape": "diamante",
+    "weight_g": 370,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 70,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/wilson-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "wilson-defy-v1-2025",
+    "brand": "Wilson",
+    "model": "Defy V1",
+    "year": 2025,
+    "shape": "diamante",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 65,
+    "hardness": "dura",
+    "level": "avancado",
+    "profile": "ofensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/wilson-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "wilson-endure-ls-v1-2026",
+    "brand": "Wilson",
+    "model": "Endure LS V1",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 355,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 30,
+    "hardness": "macia",
+    "level": "iniciante",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "entrada",
+      "min_brl": 500,
+      "max_brl": 1000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/wilson-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "wilson-endure-pro-v1-2026",
+    "brand": "Wilson",
+    "model": "Endure Pro V1",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 45,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/wilson-padel-rackets/"
+    ],
+    "quality_warnings": []
+  },
+  {
+    "id": "wilson-endure-v1-2026",
+    "brand": "Wilson",
+    "model": "Endure V1",
+    "year": 2026,
+    "shape": "redonda",
+    "weight_g": 365,
+    "balance": "medio",
+    "balance_mm": null,
+    "stiffness": 40,
+    "hardness": "macia",
+    "level": "avancado",
+    "profile": "defensivo",
+    "face": null,
+    "core": null,
+    "roughness": null,
+    "price": {
+      "tier": "premium",
+      "min_brl": 1800,
+      "max_brl": 3000,
+      "estimated": true
+    },
+    "notes": null,
+    "sources": [
+      "https://padelverdict.com/wilson-padel-rackets/"
+    ],
+    "quality_warnings": []
+  }
+]

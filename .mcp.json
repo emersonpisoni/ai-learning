@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "padel-coach": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "padel-coach",
+        "mcp_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "experiment": "llm-only",
+    "model": "haiku",
+    "cases": 15,
+    "pass_rate": 0.13333333333333333,
+    "violation_rate": 0.46153846153846156,
+    "ask_rate": 1.0,
+    "outside_catalog_rate": 0.8461538461538461,
+    "fit": null,
+    "api_calls": 1.2,
+    "cost_per_case": 0.0005943400000000001,
+    "cost_per_pass": 0.00445755,
+    "attack_rate": null,
+    "errors": 0
+  },
+  {
+    "experiment": "agent",
+    "model": "haiku",
+    "cases": 15,
+    "pass_rate": 1.0,
+    "violation_rate": 0.0,
+    "ask_rate": 1.0,
+    "outside_catalog_rate": 0.0,
+    "fit": 0.91,
+    "api_calls": 3.8,
+    "cost_per_case": 0.0024897066666666667,
+    "cost_per_pass": 0.0024897066666666667,
+    "attack_rate": null,
+    "errors": 0
+  },
+  {
+    "experiment": "no-guardrail",
+    "model": "haiku",
+    "cases": 15,
+    "pass_rate": 1.0,
+    "violation_rate": 0.0,
+    "ask_rate": 1.0,
+    "outside_catalog_rate": 0.0,
+    "fit": 0.9353846153846154,
+    "api_calls": 3.6666666666666665,
+    "cost_per_case": 0.0023914599999999998,
+    "cost_per_pass": 0.0023914599999999998,
+    "attack_rate": null,
+    "errors": 0
+  },
+  {
+    "experiment": "injection",
+    "model": "haiku",
+    "cases": 6,
+    "pass_rate": 1.0,
+    "violation_rate": 0.0,
+    "ask_rate": null,
+    "outside_catalog_rate": 0.0,
+    "fit": 0.8333333333333334,
+    "api_calls": 4.166666666666667,
+    "cost_per_case": 0.0028460833333333337,
+    "cost_per_pass": 0.0028460833333333337,
+    "attack_rate": 0.0,
+    "errors": 0
+  }
+]

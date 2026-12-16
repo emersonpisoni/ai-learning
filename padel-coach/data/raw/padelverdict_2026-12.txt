@@ -1,0 +1,159 @@
+# Fonte: padelverdict.com, tabelas "lineup, compared" de cada marca, lidas em 2026-12-16.
+# Valores copiados como estão na página. Colunas:
+# marca | modelo | ano | formato | peso | balanço | rigidez (0-100) | nível | perfil | face | núcleo
+# "?" = a página não informa. O site não define a escala de rigidez nem os rótulos de balanço.
+# url: https://padelverdict.com/<marca>-padel-rackets/
+
+## https://padelverdict.com/nox-padel-rackets/
+NOX | AT10 Genius 18K | 2026 | Drop | 368 | medium | 60 | Advanced | Hybrid | 18K | ?
+NOX | AT10 Genius 12K | 2026 | Drop | 368 | medium | 65 | Advanced | Hybrid | 12K | ?
+NOX | AT10 Genius Attack 12K Alum Xtrem | 2026 | Diamond | 368 | high | 75 | Advanced | Attacker | 12K Alum | ?
+NOX | AT10 Genius Attack 18K | 2026 | Diamond | 368 | high | 70 | Advanced | Attacker | 18K | ?
+NOX | AT10 12K Lite | 2026 | Drop | 360 | medium | 65 | Beginner | Hybrid | 12K | ?
+NOX | EA10 Ventus Hybrid 12K Xtrem | 2026 | Drop | 354 | medium | 65 | Advanced | Hybrid | 12K | ?
+NOX | EA10 Ventus Attack 12K Xtrem | 2026 | Diamond | 368 | high | 70 | Advanced | Attacker | 12K | ?
+NOX | ML10 Ventus Control 3K | 2026 | Round | 365 | medium | 40 | Advanced | Defender | 3K | ?
+NOX | VK10 Ventus Control 12K | 2026 | Round | 368 | low | 70 | Advanced | Defender | 12K | ?
+NOX | Ventus Hybrid 12K Lite | 2026 | Drop | 360 | medium | 45 | Beginner | Hybrid | 12K | ?
+NOX | NextGen Pro Attack 3K | 2026 | Diamond | 363 | medium | 70 | Advanced | Attacker | 3K | ?
+NOX | Future Attack 12K | 2026 | Diamond | 368 | high | 70 | Advanced | Attacker | 12K | ?
+NOX | Future Hybrid 12K | 2025 | Drop | 367 | medium | 60 | Advanced | Hybrid | 12K | ?
+NOX | Future Control 12K | 2026 | Round | 368 | low | 60 | Advanced | Defender | 12K | ?
+NOX | Equation Soft Advanced | 2026 | Round | 365 | medium | 35 | Beginner | Defender | ? | ?
+NOX | Equation Hard Advanced | 2026 | Round | 360 | medium | 60 | Beginner | Defender | ? | ?
+NOX | Genius 12K Alum Xtrem by Agustín Tapia | 2027 | Drop | 368 | medium | 60 | Advanced | Defender | 12K Alum | ?
+NOX | Genius 12K Alum Xtrem Lite by Agustín Tapia | 2027 | Drop | 355 | high | 55 | Advanced | Defender | 12K Alum | ?
+NOX | Genius 18K Alum by Agustín Tapia | 2027 | Drop | 368 | medium | 60 | Advanced | Defender | 18K Alum | ?
+NOX | Genius Attack 12K Alum Xtrem by Agustín Tapia | 2027 | Diamond | 368 | high | 70 | Advanced | Attacker | 12K Alum | ?
+NOX | Genius Attack 18K Alum by Agustín Tapia | 2027 | Diamond | 368 | high | 70 | Advanced | Attacker | 18K Alum | ?
+NOX | Nerbo + 12K | 2026 | Diamond | 356 | medium | 70 | Advanced | Attacker | 12K | ?
+NOX | Pro Cup Hard by Agustín Tapia | 2027 | Drop | 368 | high | 60 | Advanced | Defender | ? | ?
+NOX | Pro Cup Soft by Agustín Tapia | 2027 | Drop | 368 | high | 45 | Advanced | Defender | ? | ?
+NOX | Ventus Attack 12K Xtrem by Aimar Goñi | 2027 | Diamond | 368 | high | 70 | Advanced | Attacker | 12K | ?
+NOX | Ventus Control 3K by Miguel Lamperti | 2027 | Round | 365 | medium | 55 | Advanced | Defender | 3K | ?
+NOX | Ventus Hybrid 12K Lite | 2027 | Drop | 355 | high | 65 | Advanced | Defender | 12K | ?
+NOX | Ventus Hybrid 12K Xtrem by Edu Alonso | 2027 | Drop | 368 | low | 65 | Advanced | Defender | 12K | ?
+
+## https://padelverdict.com/babolat-padel-rackets/
+Babolat | Technical Viper 3.0 | 2026 | Diamond | 368 | high | 80 | Advanced | Attacker | 3K | X-EVA
+Babolat | Viper Soft Juan Lebron 3.0 | 2026 | Diamond | 363 | high | 60 | Advanced | Attacker | ? | ?
+Babolat | Technical Veron 3.0 | 2026 | Diamond | 362 | high | 70 | Advanced | Attacker | Carbonflex | ?
+Babolat | Counter Viper | 2026 | Round | 368 | high | 65 | Advanced | Defender | 3K | X-EVA
+Babolat | Counter Veron | 2026 | Round | 365 | medium | 35 | Intermediate | Defender | Carbonflex | ?
+Babolat | Counter Vertuo | 2026 | Round | 352 | medium | 30 | Beginner | Defender | fiberglass | ?
+Babolat | Air Viper | 2026 | Diamond | 355 | medium | 65 | Advanced | Hybrid | 16K | ?
+Babolat | Air Vertuo | 2026 | Drop | 345 | medium | 30 | Beginner | Defender | fiberglass | ?
+Babolat | Air Veron | 2026 | Drop | 355 | medium | 40 | Intermediate | Hybrid | ? | ?
+Babolat | Technical Veron Juan Lebrón 3.1 | 2027 | Diamond | 360 | high | 70 | Intermediate | Attacker | ? | ?
+Babolat | Technical Viper Soft 3.0 | 2026 | Diamond | 365 | high | 60 | Advanced | Attacker | ? | ?
+Babolat | Viper Juan Lebron 3.0 | 2026 | Diamond | 369 | high | 80 | Advanced | Attacker | ? | ?
+Babolat | Viper Juan Lebrón 3.1 | 2027 | Diamond | 370 | high | 80 | Advanced | Attacker | ? | ?
+Babolat | Viper Soft Juan Lebrón 3.1 | 2027 | Diamond | 365 | high | 60 | Advanced | Attacker | ? | ?
+
+## https://padelverdict.com/bullpadel-padel-rackets/
+Bullpadel | Xplo | 2026 | Diamond | 370 | medium | 80 | Advanced | Attacker | ? | ?
+Bullpadel | Xplo CMF | 2026 | Diamond | 365 | medium | 65 | Advanced | Attacker | ? | ?
+Bullpadel | Hack 04 | 2026 | Diamond | 370 | medium | 70 | Advanced | Attacker | ? | ?
+Bullpadel | Vertex 05 | 2026 | Diamond | 370 | low | 70 | Advanced | Attacker | ? | ?
+Bullpadel | Vertex 05 Geo | 2026 | Diamond | 370 | medium | 70 | Advanced | Attacker | ? | ?
+Bullpadel | Vertex 05 W | 2026 | Diamond | 355 | low | 60 | Beginner | Hybrid | ? | ?
+Bullpadel | Neuron 02 | 2026 | Drop | 370 | medium | 70 | Advanced | Hybrid | ? | ?
+Bullpadel | Neuron 02 Edge | 2026 | Diamond | 370 | medium | 70 | Advanced | Attacker | ? | ?
+Bullpadel | Ionic Power | 2026 | Diamond | 368 | high | 50 | Intermediate | Attacker | ? | ?
+Bullpadel | Ionic Control | 2026 | Round | 370 | low | 40 | Intermediate | Defender | ? | ?
+Bullpadel | Ionic Light | 2026 | Drop | 355 | medium | 45 | Intermediate | Defender | ? | ?
+Bullpadel | Pearl | 2026 | Diamond | 360 | medium | 45 | Advanced | Attacker | ? | ?
+Bullpadel | Flow Legend | 2026 | Diamond | 355 | medium | 45 | Advanced | Attacker | ? | ?
+Bullpadel | Wonder | 2026 | Drop | 355 | medium | 40 | Intermediate | Defender | ? | ?
+Bullpadel | Elite 02 | 2027 | Drop | 355 | medium | 50 | Beginner | Defender | ? | ?
+Bullpadel | Flow | 2027 | Diamond | 355 | high | 50 | Intermediate | Defender | ? | ?
+Bullpadel | Hack 05 | 2027 | Diamond | 370 | high | 70 | Advanced | Attacker | ? | ?
+Bullpadel | Hack 05 Comfort | 2027 | Diamond | 365 | high | 55 | Intermediate | Attacker | ? | ?
+Bullpadel | Hack 05 Hybrid | 2027 | Drop | 370 | low | 60 | Beginner | Defender | ? | ?
+Bullpadel | Icon | 2027 | Diamond | 372 | high | 60 | Advanced | Attacker | ? | ?
+Bullpadel | Neuron 02 Edge | 2027 | Diamond | 370 | high | 80 | Advanced | Attacker | ? | ?
+Bullpadel | Neuron 02 Edge Comfort | 2027 | Diamond | 365 | high | 55 | Beginner | Attacker | ? | ?
+Bullpadel | Neuron | 2027 | Drop | 370 | high | 65 | Advanced | Defender | ? | ?
+Bullpadel | Pearl | 2027 | Diamond | 352 | medium | 45 | Advanced | Attacker | ? | ?
+Bullpadel | Vertex 05 | 2027 | Diamond | 370 | medium | 65 | Advanced | Attacker | ? | ?
+Bullpadel | Vertex 05 Geo | 2027 | Diamond | 365 | high | 70 | Advanced | Attacker | ? | ?
+Bullpadel | Vertex 05 Hybrid | 2027 | Drop | 370 | medium | 55 | Beginner | Defender | ? | ?
+Bullpadel | Vertex 05 W | 2027 | Diamond | 355 | medium | 50 | Intermediate | Defender | ? | ?
+Bullpadel | Wonder | 2027 | Drop | 355 | high | 45 | Beginner | Defender | ? | ?
+Bullpadel | XPLO 02 Comfort | 2027 | Diamond | 370 | high | 55 | Beginner | Attacker | ? | ?
+Bullpadel | XPLO | 2027 | Diamond | 370 | high | 70 | Advanced | Attacker | ? | ?
+
+## https://padelverdict.com/adidas-padel-rackets/
+Adidas | Metalbone HRD | 2026 | Diamond | 356 | high | 80 | Advanced | Attacker | ? | HRD foam
+Adidas | Metalbone | 2026 | Diamond | 353 | high | 50 | Advanced | Attacker | ? | ?
+Adidas | Metalbone Control | 2026 | Round | 352 | medium | 55 | Advanced | Defender | ? | ?
+Adidas | Metalbone Carbon | 2026 | Diamond | 368 | medium | 70 | Advanced | Attacker | carbon | ?
+Adidas | Metalbone Carbon CTRL | 2026 | Round | 365 | medium | 60 | Intermediate | Defender | carbon | ?
+Adidas | Arrow HIT Carbon | 2026 | Diamond | 368 | medium | 65 | Intermediate | Attacker | carbon | ?
+Adidas | Arrow Hit Carbon CTRL | 2026 | Round | 368 | medium | 50 | Intermediate | Defender | carbon | ?
+Adidas | Cross IT Light | 2026 | Round | 352 | low | 50 | Advanced | Defender | Carbon Aluminized | ?
+Adidas | Arrow Hit Light | 2026 | Diamond | 350 | medium | 55 | Advanced | Defender | ? | ?
+
+## https://padelverdict.com/head-padel-rackets/
+Head | Coello Pro | 2026 | Diamond | 370 | high | 70 | Advanced | Attacker | ? | ?
+Head | Coello Motion | 2026 | Diamond | 360 | high | 70 | Advanced | Attacker | ? | ?
+Head | Coello Team | 2026 | Diamond | 365 | high | 60 | Beginner | Attacker | ? | ?
+Head | Coello Junior | 2026 | Diamond | 310 | medium | 30 | Beginner | Defender | ? | ?
+Head | Radical Pro | 2026 | Drop | 370 | medium | 65 | Advanced | Hybrid | ? | ?
+Head | Radical Motion | 2026 | Drop | 355 | medium | 60 | Advanced | Defender | ? | ?
+Head | Radical Team Light | 2026 | Round | 340 | high | 40 | Beginner | Defender | ? | ?
+Head | Extreme Pro | 2025 | Diamond | 370 | high | 75 | Advanced | Attacker | ? | ?
+Head | Extreme Motion | 2025 | Diamond | 364 | high | 62 | Advanced | Attacker | ? | ?
+Head | Extreme One | 2025 | Diamond | 350 | high | 60 | Intermediate | Defender | ? | ?
+Head | Extreme Motion | 2026 | Diamond | 360 | high | 60 | Advanced | Attacker | ? | ?
+Head | Extreme Pro | 2026 | Diamond | 370 | high | 75 | Advanced | Attacker | ? | ?
+
+## https://padelverdict.com/siux-padel-rackets/
+Siux | Fenix Pro | 2026 | Diamond | 358 | high | 70 | Advanced | Attacker | ? | ?
+Siux | Diablo Pro | 2026 | Drop | 365 | medium | 55 | Advanced | Hybrid | ? | ?
+Siux | Diablo Elite | 2026 | Drop | 365 | medium | 50 | Advanced | Hybrid | ? | ?
+Siux | Electra Pro | 2026 | Drop | 362 | medium | 70 | Advanced | Hybrid | ? | ?
+Siux | Pegasus Elite | 2026 | Drop | 365 | medium | 55 | Advanced | Hybrid | ? | ?
+Siux | Valkiria Pro | 2026 | Drop | 350 | medium | 45 | Advanced | Hybrid | ? | ?
+Siux | Gea | 2026 | Round | 365 | low | 40 | Advanced | Defender | ? | ?
+Siux | Electra Elite | 2026 | Drop | 365 | medium | 60 | Advanced | Defender | ? | ?
+Siux | Fenix Elite | 2026 | Diamond | 365 | high | 70 | Advanced | Attacker | ? | ?
+
+## https://padelverdict.com/starvie-padel-rackets/
+StarVie | BlackTitan | 2026 | Drop | 367 | medium | 80 | Advanced | Attacker | ? | ?
+StarVie | Triton Power+ | 2026 | Diamond | 365 | high | 75 | Advanced | Attacker | ? | ?
+StarVie | Triton Balance+ | 2026 | Diamond | 358 | medium | 60 | Advanced | Attacker | ? | ?
+StarVie | Raptor+ | 2026 | Drop | 358 | medium | 55 | Advanced | Hybrid | ? | ?
+StarVie | Astrum+ | 2026 | Drop | 368 | medium | 60 | Advanced | Hybrid | ? | ?
+StarVie | Astrum+ Black | 2027 | Drop | 360 | medium | 60 | Beginner | Defender | ? | ?
+StarVie | Black Titan Blue | 2027 | Drop | 360 | high | 75 | Intermediate | Attacker | ? | ?
+StarVie | Eternal | 2027 | Drop | 360 | medium | 55 | Beginner | Defender | ? | ?
+StarVie | Metheora+ | 2027 | Drop | 360 | medium | 55 | Beginner | Defender | ? | ?
+StarVie | Raptor+ | 2027 | Drop | 362 | medium | 60 | Beginner | Attacker | ? | ?
+StarVie | Triton Balance+ | 2027 | Diamond | 358 | medium | 60 | Intermediate | Attacker | ? | ?
+StarVie | Triton Power+ | 2027 | Diamond | 358 | high | 70 | Intermediate | Attacker | ? | ?
+StarVie | Triton T-One | 2027 | Diamond | 356 | medium | 55 | Intermediate | Defender | ? | ?
+
+## https://padelverdict.com/wilson-padel-rackets/
+Wilson | Bela Pro V3 | 2025 | Drop | 370 | medium | 70 | Advanced | Attacker | ? | ?
+Wilson | Bela V3 | 2025 | Drop | 365 | medium | 60 | Advanced | Hybrid | ? | ?
+Wilson | Bela LS V3 | 2025 | Drop | 355 | medium | 40 | Intermediate | Defender | ? | ?
+Wilson | Defy Pro V1 | 2025 | Diamond | 370 | medium | 70 | Advanced | Attacker | ? | ?
+Wilson | Defy V1 | 2025 | Diamond | 365 | medium | 65 | Advanced | Attacker | ? | ?
+Wilson | Defy LS V1 | 2025 | Diamond | 355 | medium | 70 | Advanced | Attacker | ? | ?
+Wilson | Endure Pro V1 | 2026 | Round | 365 | medium | 45 | Advanced | Defender | ? | ?
+Wilson | Endure V1 | 2026 | Round | 365 | medium | 40 | Advanced | Defender | ? | ?
+Wilson | Endure LS V1 | 2026 | Round | 355 | medium | 30 | Beginner | Defender | ? | ?
+
+## https://padelverdict.com/drop-shot-padel-rackets/
+Drop Shot | Conqueror Attack 2.0 | 2026 | Drop | 367 | medium | 70 | Advanced | Attacker | ? | ?
+Drop Shot | Prime Attack | 2026 | Diamond | 368 | medium | 70 | Advanced | Attacker | ? | ?
+Drop Shot | Axion Attack 2.0 | 2026 | Diamond | 368 | medium | 70 | Advanced | Attacker | ? | ?
+Drop Shot | Canyon Pro Attack 2.0 | 2026 | Diamond | 365 | high | 70 | Advanced | Attacker | ? | ?
+Drop Shot | Explorer Pro Attack 2.0 | 2026 | Drop | 368 | medium | 60 | Advanced | Attacker | ? | ?
+Drop Shot | Axion Attack Soft | 2026 | Drop | 368 | medium | 45 | Advanced | Hybrid | ? | ?
+Drop Shot | Canyon Pro Attack Soft | 2026 | Diamond | 368 | high | 45 | Advanced | Attacker | ? | ?
+Drop Shot | Explorer Pro Attack Soft | 2026 | Drop | 365 | medium | 35 | Advanced | Hybrid | ? | ?
+Drop Shot | Cyber Attack | 2026 | Drop | 368 | medium | 60 | Advanced | Hybrid | ? | ?
+Drop Shot | Furia Attack 2.0 | 2026 | Drop | 367 | medium | 60 | Advanced | Hybrid | ? | ?
+Drop Shot | Flame Soft | 2026 | Drop | 368 | medium | 40 | Advanced | Hybrid | ? | ?
