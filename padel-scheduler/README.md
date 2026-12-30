@@ -70,6 +70,18 @@ jogos propostos que estava certa. Em negrito, o melhor de cada modelo.
 
 O qwen roda no Mac: não tem custo de API, só tempo e energia.
 
+### Custo por jogo válido
+
+O preço por semana engana: uma versão barata que erra muito sai cara. Aqui o gasto total é dividido
+só pelos jogos que deram certo.
+
+| Versão | Haiku: gasto nas 15 semanas (US$) | Haiku: jogos válidos | Haiku: US$ por 1.000 jogos válidos | qwen: tempo por jogo válido |
+|---|---:|---:|---:|---:|
+| `simple` | 0,0044 | 6 | 0,73 | 111 s |
+| `chain` | 0,0113 | 21 | 0,54 | 124 s |
+| `plan` | 0,0248 | 23 | 1,08 | 183 s |
+| `formalize` | 0,0061 | 36 | **0,17** | **28 s** |
+
 ### 2. O que se ganha em cada troca (Haiku)
 
 | Troca | Jogos válidos | Jogos errados | Custo | Valeu a pena? |
