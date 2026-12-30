@@ -1,0 +1,2860 @@
+[
+  {
+    "id": "easy-1",
+    "level": "easy",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Gabi",
+        "text": "Posso qualquer dia, em qualquer horário. Jogo na direita."
+      },
+      {
+        "from": "Paulo",
+        "text": "Sou direita. Só posso quinta, e preciso sair até 20h30. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Ana",
+        "text": "Só consigo terça, em qualquer horário. Jogo na esquerda."
+      },
+      {
+        "from": "Nando",
+        "text": "Meu lado é o direito. Quinta só a partir das 20h; terça, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Sofia",
+        "text": "Tô com dor no cotovelo, volto só no mês que vem."
+      },
+      {
+        "from": "Olívia",
+        "text": "Sou esquerda. Só consigo terça, em qualquer horário."
+      },
+      {
+        "from": "João",
+        "text": "Meu lado é o esquerdo. Só consigo terça, em qualquer horário."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 2,
+    "greedyGames": 2
+  },
+  {
+    "id": "easy-2",
+    "level": "easy",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Bruno",
+        "text": "Jogo na direita. Posso todos os horários, menos terça às 19:00."
+      },
+      {
+        "from": "Fábio",
+        "text": "Sou esquerda. Terça só a partir das 20h; quinta, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Ana",
+        "text": "Posso qualquer dia, em qualquer horário. Sou esquerda."
+      },
+      {
+        "from": "Caio",
+        "text": "Sou direita. Posso qualquer dia, menos terça."
+      },
+      {
+        "from": "Léo",
+        "text": "Jogo na direita. Só posso quinta, e só a partir das 20h."
+      },
+      {
+        "from": "Nando",
+        "text": "Alguém tem overgrip sobrando?"
+      },
+      {
+        "from": "João",
+        "text": "Só consigo quinta, em qualquer horário. Sou esquerda. Só um jogo essa semana, por favor."
+      }
+    ],
+    "truth": [
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 2,
+    "greedyGames": 2
+  },
+  {
+    "id": "easy-3",
+    "level": "easy",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Léo",
+        "text": "Sou esquerda. Posso todos os horários, menos terça às 19:00."
+      },
+      {
+        "from": "Duda",
+        "text": "Meu lado é o esquerdo. Só posso terça, e só a partir das 20h."
+      },
+      {
+        "from": "Nando",
+        "text": "Posso todos os horários, menos terça às 19:00. Jogo na esquerda."
+      },
+      {
+        "from": "Ana",
+        "text": "Quem ficou com a minha garrafinha no último jogo?"
+      },
+      {
+        "from": "Fábio",
+        "text": "Posso todos os horários, menos terça às 19:00. Faço os dois lados."
+      },
+      {
+        "from": "Heitor",
+        "text": "Só posso quinta, e só a partir das 20h. Meu lado é o direito."
+      },
+      {
+        "from": "Caio",
+        "text": "Posso todos os horários, menos terça às 19:00. Tanto faz o lado."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 2,
+    "greedyGames": 2
+  },
+  {
+    "id": "easy-4",
+    "level": "easy",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Duda",
+        "text": "Sou direita. Posso qualquer dia, menos terça."
+      },
+      {
+        "from": "Sofia",
+        "text": "Só posso terça, e só a partir das 20h. Sou esquerda."
+      },
+      {
+        "from": "Ana",
+        "text": "Jogo na esquerda. Só posso terça, e só a partir das 20h."
+      },
+      {
+        "from": "Léo",
+        "text": "Jogo na direita. Posso todos os horários, menos quinta às 19:00."
+      },
+      {
+        "from": "Heitor",
+        "text": "Quem ficou com a minha garrafinha no último jogo?"
+      },
+      {
+        "from": "Olívia",
+        "text": "Sou esquerda. Terça só a partir das 20h; quinta, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Íris",
+        "text": "Tanto faz o lado. Posso qualquer dia, menos terça."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 1,
+    "greedyGames": 1
+  },
+  {
+    "id": "easy-5",
+    "level": "easy",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Karen",
+        "text": "Tanto faz o lado. Só posso quinta, e só a partir das 20h. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Gabi",
+        "text": "Meu lado é o direito. Terça só a partir das 20h; quinta, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Fábio",
+        "text": "Sou esquerda. Só posso terça, e só a partir das 20h."
+      },
+      {
+        "from": "Nando",
+        "text": "Posso qualquer dia, menos terça. Jogo na direita ou na esquerda. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Léo",
+        "text": "Alguém tem overgrip sobrando?"
+      },
+      {
+        "from": "Marina",
+        "text": "Meu lado é o direito. Só posso terça, e só a partir das 20h."
+      },
+      {
+        "from": "Sofia",
+        "text": "Posso qualquer dia, em qualquer horário. Jogo na direita."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 1,
+    "greedyGames": 1
+  },
+  {
+    "id": "medium-1",
+    "level": "medium",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 1
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Bruno",
+        "text": "Posso qualquer dia, menos terça. Sou direita."
+      },
+      {
+        "from": "Karen",
+        "text": "Só posso terça, e preciso sair até 20h30. Meu lado é o esquerdo."
+      },
+      {
+        "from": "Paulo",
+        "text": "Essa semana não vou conseguir jogar, gente."
+      },
+      {
+        "from": "Íris",
+        "text": "Meu lado é o esquerdo. Posso qualquer dia, menos quinta. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Fábio",
+        "text": "Meu lado é o direito. Posso qualquer dia, menos terça. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Edu",
+        "text": "Sou direita. Só posso sábado, e preciso sair até 10h30."
+      },
+      {
+        "from": "Heitor",
+        "text": "Sou esquerda. Quinta só a partir das 20h; terça, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Caio",
+        "text": "Meu lado é o direito. Posso todos os horários, menos sábado às 09:00."
+      },
+      {
+        "from": "Rafa",
+        "text": "Sou esquerda. Quinta só a partir das 20h; sábado, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Nando",
+        "text": "Tô com dor no cotovelo, volto só no mês que vem."
+      },
+      {
+        "from": "Marina",
+        "text": "Posso qualquer dia, em qualquer horário. Sou direita."
+      },
+      {
+        "from": "Gabi",
+        "text": "Tanto faz o lado. Posso qualquer dia, em qualquer horário."
+      },
+      {
+        "from": "Íris",
+        "text": "Gente, mudou aqui: sábado não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Edu",
+        "side": "direita",
+        "slots": [
+          "sab-09:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 4,
+    "greedyGames": 3
+  },
+  {
+    "id": "medium-2",
+    "level": "medium",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 1
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "João",
+        "text": "Tanto faz o lado. Posso qualquer dia, menos quinta."
+      },
+      {
+        "from": "Paulo",
+        "text": "Jogo na direita. Posso todos os horários, menos quinta às 19:00."
+      },
+      {
+        "from": "Caio",
+        "text": "Sou direita. Só posso quinta, e preciso sair até 20h30."
+      },
+      {
+        "from": "Fábio",
+        "text": "Tanto faz o lado. Posso todos os horários, menos quinta às 19:00."
+      },
+      {
+        "from": "Bruno",
+        "text": "Essa semana não vou conseguir jogar, gente."
+      },
+      {
+        "from": "Heitor",
+        "text": "Alguém tem overgrip sobrando?"
+      },
+      {
+        "from": "Karen",
+        "text": "Posso qualquer dia, menos quinta. Jogo na direita."
+      },
+      {
+        "from": "Nando",
+        "text": "Sou esquerda. Só consigo sábado, em qualquer horário."
+      },
+      {
+        "from": "Sofia",
+        "text": "Só posso quinta, e só a partir das 20h. Tanto faz o lado."
+      },
+      {
+        "from": "Marina",
+        "text": "Só consigo sábado, em qualquer horário. Meu lado é o esquerdo. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Léo",
+        "text": "Só posso sábado, e preciso sair até 10h30. Meu lado é o esquerdo."
+      },
+      {
+        "from": "Duda",
+        "text": "Só posso terça, e preciso sair até 20h30. Sou direita."
+      },
+      {
+        "from": "João",
+        "text": "Gente, mudou aqui: sábado não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Karen",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "ter-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "ambos",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 3,
+    "greedyGames": 2
+  },
+  {
+    "id": "medium-3",
+    "level": "medium",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 1
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Nando",
+        "text": "Jogo na esquerda. Posso todos os horários, menos terça às 19:00."
+      },
+      {
+        "from": "Heitor",
+        "text": "Posso todos os horários, menos terça às 19:00. Meu lado é o direito."
+      },
+      {
+        "from": "Sofia",
+        "text": "Posso qualquer dia, menos quinta. Tanto faz o lado. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Íris",
+        "text": "Sábado só a partir das 10h; quinta, em qualquer horário. Outros dias não. Jogo na esquerda."
+      },
+      {
+        "from": "Paulo",
+        "text": "Sábado só a partir das 10h; terça, em qualquer horário. Outros dias não. Jogo na esquerda."
+      },
+      {
+        "from": "Fábio",
+        "text": "Jogo na direita ou na esquerda. Terça só a partir das 20h; quinta, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Rafa",
+        "text": "Quem ficou com a minha garrafinha no último jogo?"
+      },
+      {
+        "from": "Karen",
+        "text": "Tanto faz o lado. Só posso terça, e preciso sair até 20h30."
+      },
+      {
+        "from": "Caio",
+        "text": "Meu lado é o esquerdo. Posso qualquer dia, menos quinta."
+      },
+      {
+        "from": "Olívia",
+        "text": "Viram a final do torneio ontem?"
+      },
+      {
+        "from": "Ana",
+        "text": "Posso qualquer dia, em qualquer horário. Jogo na direita."
+      },
+      {
+        "from": "Marina",
+        "text": "Posso todos os horários, menos terça às 19:00. Jogo na direita. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Heitor",
+        "text": "Gente, mudou aqui: quinta não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ],
+    "bestGames": 4,
+    "greedyGames": 3
+  },
+  {
+    "id": "medium-4",
+    "level": "medium",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 1
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Marina",
+        "text": "Só consigo quinta, em qualquer horário. Jogo na esquerda. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Gabi",
+        "text": "Sou direita. Só consigo terça, em qualquer horário."
+      },
+      {
+        "from": "Rafa",
+        "text": "Só posso terça, e só a partir das 20h. Meu lado é o esquerdo. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Olívia",
+        "text": "Sou esquerda. Só posso sábado, e só a partir das 10h."
+      },
+      {
+        "from": "Duda",
+        "text": "Quinta só a partir das 20h; sábado, em qualquer horário. Outros dias não. Sou esquerda."
+      },
+      {
+        "from": "Íris",
+        "text": "Posso qualquer dia, em qualquer horário. Sou esquerda."
+      },
+      {
+        "from": "Ana",
+        "text": "Sou direita. Posso todos os horários, menos quinta às 19:00."
+      },
+      {
+        "from": "Fábio",
+        "text": "Meu lado é o direito. Posso todos os horários, menos quinta às 19:00."
+      },
+      {
+        "from": "Sofia",
+        "text": "Posso qualquer dia, em qualquer horário. Jogo na esquerda. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Léo",
+        "text": "Alguém tem overgrip sobrando?"
+      },
+      {
+        "from": "Edu",
+        "text": "Meu lado é o esquerdo. Sábado só a partir das 10h; quinta, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Karen",
+        "text": "Essa semana não vou conseguir jogar, gente."
+      },
+      {
+        "from": "Sofia",
+        "text": "Gente, mudou aqui: sábado não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 3,
+    "greedyGames": 2
+  },
+  {
+    "id": "medium-5",
+    "level": "medium",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 1
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Caio",
+        "text": "Posso qualquer dia, menos quinta. Jogo na esquerda."
+      },
+      {
+        "from": "Karen",
+        "text": "Tanto faz o lado. Quinta só a partir das 20h; terça, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Duda",
+        "text": "Sou esquerda. Posso todos os horários, menos sábado às 09:00."
+      },
+      {
+        "from": "Sofia",
+        "text": "Alguém tem overgrip sobrando?"
+      },
+      {
+        "from": "Fábio",
+        "text": "Posso todos os horários, menos sábado às 09:00. Sou esquerda."
+      },
+      {
+        "from": "Nando",
+        "text": "Jogo na esquerda. Posso todos os horários, menos quinta às 19:00."
+      },
+      {
+        "from": "João",
+        "text": "Tô com dor no cotovelo, volto só no mês que vem."
+      },
+      {
+        "from": "Léo",
+        "text": "Jogo na direita ou na esquerda. Só posso sábado, e só a partir das 10h."
+      },
+      {
+        "from": "Paulo",
+        "text": "Jogo na direita. Posso qualquer dia, em qualquer horário."
+      },
+      {
+        "from": "Edu",
+        "text": "Só posso terça, e só a partir das 20h. Jogo na direita ou na esquerda. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Heitor",
+        "text": "Jogo na esquerda. Só posso quinta, e preciso sair até 20h30."
+      },
+      {
+        "from": "Íris",
+        "text": "Meu lado é o esquerdo. Posso qualquer dia, menos terça."
+      },
+      {
+        "from": "Nando",
+        "text": "Gente, mudou aqui: sábado não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "ambos",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 3,
+    "greedyGames": 2
+  },
+  {
+    "id": "hard-1",
+    "level": "hard",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 2
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 2
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 2
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 2
+      }
+    ],
+    "messages": [
+      {
+        "from": "Paulo",
+        "text": "Só posso sábado, e só a partir das 10h. Jogo na direita."
+      },
+      {
+        "from": "João",
+        "text": "Posso todos os horários, menos quinta às 19:00. Jogo na esquerda."
+      },
+      {
+        "from": "Edu",
+        "text": "Essa semana não vou conseguir jogar, gente."
+      },
+      {
+        "from": "Léo",
+        "text": "Só posso terça, e preciso sair até 20h30. Meu lado é o esquerdo."
+      },
+      {
+        "from": "Karen",
+        "text": "Só consigo sábado, em qualquer horário. Faço os dois lados."
+      },
+      {
+        "from": "Marina",
+        "text": "Viram a final do torneio ontem?"
+      },
+      {
+        "from": "Sofia",
+        "text": "Jogo na esquerda. Posso qualquer dia, menos quinta."
+      },
+      {
+        "from": "Olívia",
+        "text": "Jogo na direita ou na esquerda. Só consigo sábado, em qualquer horário. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Caio",
+        "text": "Sou esquerda. Posso qualquer dia, em qualquer horário."
+      },
+      {
+        "from": "Nando",
+        "text": "Sou direita. Só consigo sábado, em qualquer horário. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Rafa",
+        "text": "Meu lado é o esquerdo. Posso qualquer dia, em qualquer horário."
+      },
+      {
+        "from": "Íris",
+        "text": "Posso todos os horários, menos sábado às 09:00. Jogo na direita."
+      },
+      {
+        "from": "Gabi",
+        "text": "Posso qualquer dia, menos sábado. Meu lado é o direito."
+      },
+      {
+        "from": "Duda",
+        "text": "Jogo na direita ou na esquerda. Posso qualquer dia, menos quinta."
+      },
+      {
+        "from": "Heitor",
+        "text": "Só consigo terça, em qualquer horário. Faço os dois lados."
+      },
+      {
+        "from": "Ana",
+        "text": "Quem ficou com a minha garrafinha no último jogo?"
+      },
+      {
+        "from": "Fábio",
+        "text": "Meu lado é o esquerdo. Só consigo quinta, em qualquer horário."
+      },
+      {
+        "from": "Caio",
+        "text": "Gente, mudou aqui: quinta não consigo mais."
+      },
+      {
+        "from": "Íris",
+        "text": "Gente, mudou aqui: quinta não consigo mais."
+      },
+      {
+        "from": "Sofia",
+        "text": "Gente, mudou aqui: terça não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "ambos",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 5,
+    "greedyGames": 4
+  },
+  {
+    "id": "hard-2",
+    "level": "hard",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 2
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 2
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 2
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Sofia",
+        "text": "Posso todos os horários, menos terça às 19:00. Jogo na direita."
+      },
+      {
+        "from": "Ana",
+        "text": "Sou esquerda. Só consigo sábado, em qualquer horário."
+      },
+      {
+        "from": "João",
+        "text": "Quem ficou com a minha garrafinha no último jogo?"
+      },
+      {
+        "from": "Edu",
+        "text": "Só posso quinta, e preciso sair até 20h30. Tanto faz o lado."
+      },
+      {
+        "from": "Marina",
+        "text": "Jogo na direita ou na esquerda. Só posso sábado, e preciso sair até 10h30."
+      },
+      {
+        "from": "Nando",
+        "text": "Jogo na direita. Posso qualquer dia, em qualquer horário."
+      },
+      {
+        "from": "Heitor",
+        "text": "Sou esquerda. Posso todos os horários, menos terça às 19:00."
+      },
+      {
+        "from": "Íris",
+        "text": "Meu lado é o direito. Posso qualquer dia, em qualquer horário. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Karen",
+        "text": "Posso todos os horários, menos quinta às 19:00. Meu lado é o esquerdo."
+      },
+      {
+        "from": "Bruno",
+        "text": "Essa semana não vou conseguir jogar, gente."
+      },
+      {
+        "from": "Caio",
+        "text": "Jogo na direita. Só posso quinta, e só a partir das 20h. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Duda",
+        "text": "Meu lado é o esquerdo. Só consigo sábado, em qualquer horário. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Gabi",
+        "text": "Posso todos os horários, menos quinta às 19:00. Jogo na esquerda."
+      },
+      {
+        "from": "Léo",
+        "text": "Quem ficou com a minha garrafinha no último jogo?"
+      },
+      {
+        "from": "Olívia",
+        "text": "Sábado só a partir das 10h; terça, em qualquer horário. Outros dias não. Meu lado é o direito."
+      },
+      {
+        "from": "Fábio",
+        "text": "Jogo na direita. Sábado só a partir das 10h; terça, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Paulo",
+        "text": "Só consigo sábado, em qualquer horário. Jogo na direita."
+      },
+      {
+        "from": "Olívia",
+        "text": "Gente, mudou aqui: terça não consigo mais."
+      },
+      {
+        "from": "Gabi",
+        "text": "Gente, mudou aqui: terça não consigo mais."
+      },
+      {
+        "from": "Íris",
+        "text": "Gente, mudou aqui: sábado não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Íris",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "ambos",
+        "slots": [
+          "sab-09:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 5,
+    "greedyGames": 4
+  },
+  {
+    "id": "hard-3",
+    "level": "hard",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 2
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 2
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 1
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Sofia",
+        "text": "Jogo na direita. Posso qualquer dia, menos terça."
+      },
+      {
+        "from": "Edu",
+        "text": "Jogo na esquerda. Quinta só a partir das 20h; sábado, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Karen",
+        "text": "Meu lado é o esquerdo. Só posso quinta, e preciso sair até 20h30. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Heitor",
+        "text": "Posso todos os horários, menos quinta às 19:00. Sou direita."
+      },
+      {
+        "from": "Gabi",
+        "text": "Alguém tem overgrip sobrando?"
+      },
+      {
+        "from": "Fábio",
+        "text": "Tô com dor no cotovelo, volto só no mês que vem."
+      },
+      {
+        "from": "Ana",
+        "text": "Só posso sábado, e preciso sair até 10h30. Sou direita."
+      },
+      {
+        "from": "Rafa",
+        "text": "Sou direita. Posso qualquer dia, menos quinta."
+      },
+      {
+        "from": "Caio",
+        "text": "Posso qualquer dia, menos quinta. Meu lado é o direito."
+      },
+      {
+        "from": "Marina",
+        "text": "Meu lado é o esquerdo. Posso qualquer dia, em qualquer horário. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Íris",
+        "text": "Só posso terça, e só a partir das 20h. Jogo na esquerda."
+      },
+      {
+        "from": "Olívia",
+        "text": "Terça só a partir das 20h; sábado, em qualquer horário. Outros dias não. Faço os dois lados."
+      },
+      {
+        "from": "Paulo",
+        "text": "Meu lado é o esquerdo. Posso todos os horários, menos sábado às 09:00."
+      },
+      {
+        "from": "Nando",
+        "text": "Alguém tem overgrip sobrando?"
+      },
+      {
+        "from": "Bruno",
+        "text": "Só posso quinta, e preciso sair até 20h30. Jogo na esquerda. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "João",
+        "text": "Posso qualquer dia, menos sábado. Tanto faz o lado. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Léo",
+        "text": "Sábado só a partir das 10h; terça, em qualquer horário. Outros dias não. Faço os dois lados. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Rafa",
+        "text": "Gente, mudou aqui: sábado não consigo mais."
+      },
+      {
+        "from": "Sofia",
+        "text": "Gente, mudou aqui: sábado não consigo mais."
+      },
+      {
+        "from": "Caio",
+        "text": "Gente, mudou aqui: terça não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Olívia",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Bruno",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "sab-09:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 5,
+    "greedyGames": 2
+  },
+  {
+    "id": "hard-4",
+    "level": "hard",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 2
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 2
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 2
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 2
+      }
+    ],
+    "messages": [
+      {
+        "from": "Léo",
+        "text": "Tô com dor no cotovelo, volto só no mês que vem."
+      },
+      {
+        "from": "Sofia",
+        "text": "Jogo na direita ou na esquerda. Só posso quinta, e só a partir das 20h."
+      },
+      {
+        "from": "Karen",
+        "text": "Posso qualquer dia, em qualquer horário. Sou esquerda."
+      },
+      {
+        "from": "João",
+        "text": "Essa semana não vou conseguir jogar, gente."
+      },
+      {
+        "from": "Ana",
+        "text": "Terça só a partir das 20h; quinta, em qualquer horário. Outros dias não. Jogo na direita."
+      },
+      {
+        "from": "Olívia",
+        "text": "Só posso quinta, e só a partir das 20h. Meu lado é o direito."
+      },
+      {
+        "from": "Duda",
+        "text": "Jogo na direita ou na esquerda. Posso qualquer dia, menos quinta."
+      },
+      {
+        "from": "Caio",
+        "text": "Posso qualquer dia, em qualquer horário. Jogo na esquerda."
+      },
+      {
+        "from": "Gabi",
+        "text": "Quinta só a partir das 20h; terça, em qualquer horário. Outros dias não. Sou esquerda."
+      },
+      {
+        "from": "Íris",
+        "text": "Tanto faz o lado. Posso qualquer dia, menos sábado."
+      },
+      {
+        "from": "Edu",
+        "text": "Só posso terça, e preciso sair até 20h30. Meu lado é o esquerdo."
+      },
+      {
+        "from": "Heitor",
+        "text": "Quinta só a partir das 20h; terça, em qualquer horário. Outros dias não. Meu lado é o direito."
+      },
+      {
+        "from": "Bruno",
+        "text": "Jogo na direita. Só posso terça, e só a partir das 20h."
+      },
+      {
+        "from": "Marina",
+        "text": "Faço os dois lados. Posso qualquer dia, em qualquer horário."
+      },
+      {
+        "from": "Rafa",
+        "text": "Essa semana não vou conseguir jogar, gente."
+      },
+      {
+        "from": "Nando",
+        "text": "Sou esquerda. Quinta só a partir das 20h; sábado, em qualquer horário. Outros dias não. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Paulo",
+        "text": "Quinta só a partir das 20h; terça, em qualquer horário. Outros dias não. Meu lado é o esquerdo."
+      },
+      {
+        "from": "Nando",
+        "text": "Gente, mudou aqui: sábado não consigo mais."
+      },
+      {
+        "from": "Duda",
+        "text": "Gente, mudou aqui: sábado não consigo mais."
+      },
+      {
+        "from": "Heitor",
+        "text": "Gente, mudou aqui: terça não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Duda",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "ambos",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 5,
+    "greedyGames": 4
+  },
+  {
+    "id": "hard-5",
+    "level": "hard",
+    "slots": [
+      {
+        "id": "ter-19:00",
+        "label": "terça, das 19:00 às 20:30",
+        "courts": 1
+      },
+      {
+        "id": "ter-20:30",
+        "label": "terça, das 20:30 às 22:00",
+        "courts": 2
+      },
+      {
+        "id": "qui-19:00",
+        "label": "quinta, das 19:00 às 20:30",
+        "courts": 2
+      },
+      {
+        "id": "qui-20:30",
+        "label": "quinta, das 20:30 às 22:00",
+        "courts": 1
+      },
+      {
+        "id": "sab-09:00",
+        "label": "sábado, das 09:00 às 10:30",
+        "courts": 2
+      },
+      {
+        "id": "sab-10:30",
+        "label": "sábado, das 10:30 às 12:00",
+        "courts": 1
+      }
+    ],
+    "messages": [
+      {
+        "from": "Marina",
+        "text": "Jogo na direita. Posso qualquer dia, em qualquer horário. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Olívia",
+        "text": "Jogo na direita. Posso todos os horários, menos sábado às 09:00."
+      },
+      {
+        "from": "Gabi",
+        "text": "Faço os dois lados. Posso todos os horários, menos terça às 19:00."
+      },
+      {
+        "from": "Bruno",
+        "text": "Meu lado é o direito. Só posso terça, e preciso sair até 20h30."
+      },
+      {
+        "from": "João",
+        "text": "Meu lado é o esquerdo. Terça só a partir das 20h; sábado, em qualquer horário. Outros dias não."
+      },
+      {
+        "from": "Nando",
+        "text": "Sou direita. Só posso sábado, e preciso sair até 10h30. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Ana",
+        "text": "Só posso sábado, e preciso sair até 10h30. Sou esquerda."
+      },
+      {
+        "from": "Sofia",
+        "text": "Só posso terça, e só a partir das 20h. Sou direita."
+      },
+      {
+        "from": "Paulo",
+        "text": "Viram a final do torneio ontem?"
+      },
+      {
+        "from": "Heitor",
+        "text": "Posso qualquer dia, em qualquer horário. Meu lado é o esquerdo."
+      },
+      {
+        "from": "Léo",
+        "text": "Jogo na esquerda. Só posso terça, e só a partir das 20h."
+      },
+      {
+        "from": "Fábio",
+        "text": "Só posso quinta, e preciso sair até 20h30. Meu lado é o esquerdo."
+      },
+      {
+        "from": "Duda",
+        "text": "Posso todos os horários, menos sábado às 09:00. Sou esquerda."
+      },
+      {
+        "from": "Rafa",
+        "text": "Jogo na direita ou na esquerda. Posso todos os horários, menos terça às 19:00."
+      },
+      {
+        "from": "Caio",
+        "text": "Tô com dor no cotovelo, volto só no mês que vem."
+      },
+      {
+        "from": "Íris",
+        "text": "Posso todos os horários, menos sábado às 09:00. Faço os dois lados. Só um jogo essa semana, por favor."
+      },
+      {
+        "from": "Karen",
+        "text": "Quem ficou com a minha garrafinha no último jogo?"
+      },
+      {
+        "from": "Rafa",
+        "text": "Gente, mudou aqui: quinta não consigo mais."
+      },
+      {
+        "from": "João",
+        "text": "Gente, mudou aqui: terça não consigo mais."
+      },
+      {
+        "from": "Heitor",
+        "text": "Gente, mudou aqui: terça não consigo mais."
+      }
+    ],
+    "truth": [
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "sab-09:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Rafa",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-19:00"
+        ],
+        "maxGames": 2
+      }
+    ],
+    "bestGames": 5,
+    "greedyGames": 3
+  }
+]

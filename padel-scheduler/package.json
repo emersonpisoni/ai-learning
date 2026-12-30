@@ -1,0 +1,16 @@
+{
+  "name": "padel-scheduler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Estudo: quem deve montar os jogos de padel, o LLM sozinho, o LLM corrigido pelo código ou um solver?",
+  "type": "module",
+  "scripts": {
+    "weeks": "node generate-weeks.js",
+    "eval": "node evaluate.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "highs": "^1.16.1"
+  }
+}

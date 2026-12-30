@@ -1,4 +1,5 @@
 <title>Caderno de IA</title>
+<meta name="claude:search" content="Caderno de estudos de engenharia de IA em português, organizado por tópicos: RAG, avaliação, tool use, agentes e MCP, e LLM com solver. Cada página traz uma ideia-chave, um visual e detalhes recolhidos. Navegação por menu lateral ou setas do teclado.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;700&display=swap">
@@ -265,6 +266,16 @@ td.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
 dl.gl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 20px; margin: 0; }
 dl.gl dt { font-weight: 700; color: var(--fg); }
 dl.gl dd { margin: 0; }
+
+/* barras com nome do modelo (tópico LLM × solver) */
+.bar.named { grid-template-columns: 76px minmax(0, 1fr) 64px; }
+.bar.named .who { font-size: 13px; color: var(--muted); }
+.track.split { display: flex; gap: 2px; background: none; border-bottom: 1px solid var(--line); height: 21px; }
+.lane .lead { color: var(--muted); margin: 4px 0 14px; }
+.block .lane + .lane { margin-top: 44px; }
+.step h3 a { color: inherit; }
+details.more .body { grid-template-columns: minmax(0, 1fr); }
+details.more:has(.codebox), details.more:has(table) { max-width: none; }
 
 footer { padding-block: 40px 64px; font-size: 14px; color: var(--muted); }
 
@@ -982,6 +993,216 @@ Pergunta: Qual é a garantia da bateria?</pre>
           <p><b>A aula completa, arquivo por arquivo:</b> <code>padel-coach/AULA.md</code></p>
         </div>
       </details>
+    </div>
+  </section>
+  </article>
+
+  <!-- ===================== TÓPICO: MONTAR JOGOS (padel-scheduler) ===================== -->
+  <article class="topic" data-topic="scheduler" data-title="LLM × solver" data-status="done" data-desc="Montar jogos de padel a partir de mensagens: quatro arquiteturas, dois modelos e o mesmo problema.">
+  <section id="scheduler" data-title="Visão geral" class="hero gutter">
+    <div class="wrap">
+      <p class="label">Tópico · LLM × solver</p>
+      <h1>Quem monta os jogos?</h1>
+      <p class="sub">O LLM sozinho, o LLM corrigido pelo código ou um solver?</p>
+      <div class="stack"><span>JavaScript</span><span>4 versões</span><span>qwen3 8b local</span><span>Haiku 5.5</span><span>15 semanas</span><span>padel-scheduler/</span></div>
+      <div class="tldr">
+        <div><span class="n">1</span><p>O LLM lê as mensagens. O solver monta os jogos.</p></div>
+        <div><span class="n">2</span><p>Mudar a arquitetura ajudou mais que mudar o modelo.</p></div>
+        <div><span class="n">3</span><p>O que ainda falha é a leitura, quando alguém muda de ideia.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scheduler-problema" data-title="O problema" class="block gutter">
+    <div class="wrap">
+      <p class="label">O problema</p>
+      <h2>Mensagens soltas, regras exatas</h2>
+      <p class="key">Ler exige <b>interpretar</b>. Montar exige <b>combinar tudo sem errar</b>. São habilidades diferentes.</p>
+      <div class="two">
+        <div class="card"><h3>O que chega</h3>
+          <p class="ask" style="margin:14px 0 10px">"Posso qualquer dia, menos quinta. Jogo na esquerda."</p>
+          <p class="ask" style="margin:0 0 10px">"Só um jogo essa semana, por favor."</p>
+          <p class="ask" style="margin:0">"Gente, mudou aqui: terça não consigo mais."</p></div>
+        <div class="card"><h3>O que não pode quebrar</h3>
+          <p class="small">Quatro jogadores, com um da esquerda e um da direita em cada dupla.</p>
+          <p class="small">Todos disponíveis no horário inteiro.</p>
+          <p class="small">Ninguém em dois jogos ao mesmo tempo nem acima do seu limite.</p>
+          <p class="small">Sem passar do número de quadras.</p>
+          <p class="small"><b>Objetivo:</b> o maior número de jogos possível.</p></div>
+      </div>
+      <p class="where">generate-weeks.js · rules.js</p>
+    </div>
+  </section>
+
+  <section id="scheduler-versoes" data-title="As quatro versões" class="block alt gutter">
+    <div class="wrap">
+      <p class="label">Como foi feito</p>
+      <h2>Cada versão muda uma peça</h2>
+      <p class="key">As três últimas usam <b>a mesma leitura</b>. A diferença entre elas é só quem monta.</p>
+
+      <div class="lane"><p class="lname">VERSÃO 1</p><h3>Simples</h3><p class="lead">Um pedido só. Ninguém confere.</p><div class="flow"><div class="node"><b>mensagens</b><span>texto</span></div><span class="arrow" aria-hidden="true">→</span><div class="node hub"><b>LLM</b><span>lê e monta</span></div><span class="arrow" aria-hidden="true">→</span><div class="node"><b>jogos</b><span>sem conferência</span></div></div>
+      <details class="more"><summary>Ver no código</summary><div class="body"><pre class="codebox">async function simple(week, usage) {
+  const reply = await askJson(simplePrompt(week), gamesSchema(week), usage);
+  return { games: reply?.games ?? [] };
+}</pre><p>Uma chamada ao modelo. O que ele responder é o resultado.</p></div></details></div>
+
+      <div class="lane"><p class="lname">VERSÃO 2</p><h3>Prompt chain</h3><p class="lead">Ler e montar viram etapas. O código descarta o jogo errado.</p><div class="flow"><div class="node"><b>mensagens</b><span>texto</span></div><span class="arrow" aria-hidden="true">→</span><div class="node hub"><b>LLM lê</b><span>extractPlayers</span></div><span class="arrow" aria-hidden="true">→</span><div class="node hub"><b>LLM monta</b><span>assemblePrompt</span></div><span class="arrow" aria-hidden="true">→</span><div class="node"><b>código filtra</b><span>checkGames</span></div></div>
+      <details class="more"><summary>Ver no código</summary><div class="body"><pre class="codebox">async function chain(week, usage) {
+  const players = await extractPlayers(week, usage);
+  const reply = await askJson(assemblePrompt(players, week.slots), gamesSchema(week), usage);
+  <span class="c">// Portão 2: só passam os jogos que respeitam o que foi lido.</span>
+  const { valid } = checkGames(reply?.games ?? [], players, week.slots);
+  return { games: valid, players };
+}</pre><p>Duas chamadas. O <code>checkGames</code> aqui compara os jogos com os dados que o LLM <b>leu</b>, não com o gabarito.</p></div></details></div>
+
+      <div class="lane"><p class="lname">VERSÃO 3</p><h3>Plan and execute</h3><p class="lead">O código explica o erro e o LLM refaz, com até 4 planos.</p><div class="flow"><div class="node"><b>mensagens</b><span>texto</span></div><span class="arrow" aria-hidden="true">→</span><div class="node hub"><b>LLM lê</b><span>extractPlayers</span></div><span class="arrow" aria-hidden="true">→</span><div class="node hub"><b>LLM planeja</b><span>a semana toda</span></div><span class="arrow" aria-hidden="true">→</span><div class="node"><b>código aponta erros</b><span>↺ fixPrompt</span></div></div>
+      <details class="more"><summary>Ver no código</summary><div class="body"><pre class="codebox">async function plan(week, usage) {
+  const players = await extractPlayers(week, usage);
+  const messages = assemblePrompt(players, week.slots);
+  let best = [];
+  let plans = 0;
+  while (plans &lt; MAX_PLANS) {
+    plans += 1;
+    const reply = await askJson(messages, gamesSchema(week), usage);
+    const games = reply?.games ?? [];
+    const { valid, errors } = checkGames(games, players, week.slots);
+    if (valid.length &gt; best.length) best = valid;
+    if (reply &amp;&amp; !errors.length) break;
+    messages.push({ role: "assistant", content: JSON.stringify({ games }) },
+      { role: "user", content: fixPrompt(reply ? errors : ["a resposta veio incompleta"]) });
+  }
+  return { games: best, players, plans };
+}</pre><p>De 2 a 5 chamadas. Guarda o melhor plano encontrado, contando só os jogos sem erro.</p></div></details></div>
+
+      <div class="lane"><p class="lname">VERSÃO 4</p><h3>Formalize then solve</h3><p class="lead">O LLM só lê. Um solver monta.</p><div class="flow"><div class="node"><b>mensagens</b><span>texto</span></div><span class="arrow" aria-hidden="true">→</span><div class="node hub"><b>LLM lê</b><span>extractPlayers</span></div><span class="arrow" aria-hidden="true">→</span><div class="node"><b>solver monta</b><span>solve()</span></div><span class="arrow" aria-hidden="true">→</span><div class="node"><b>jogos</b><span>o máximo possível</span></div></div>
+      <details class="more"><summary>Ver no código</summary><div class="body"><pre class="codebox">async function formalize(week, usage) {
+  const players = await extractPlayers(week, usage);
+  return { games: solve(players, week.slots), players };
+}</pre><p>Uma chamada. O solver recebe as regras e o objetivo e devolve a maior quantidade de jogos possível para os dados lidos.</p></div></details></div>
+      <p class="where">designs.js</p>
+    </div>
+  </section>
+
+  <section id="scheduler-resultados" data-title="O resultado" class="block gutter">
+    <div class="wrap">
+      <p class="label">Resultado principal</p>
+      <h2>O solver ganhou com os dois modelos</h2>
+      <p class="key">Jogos válidos em 15 semanas. O máximo possível era <b>50</b>.</p>
+      <div class="chart" role="img" aria-label="Jogos válidos de 50: Simples: qwen3 8b 2, Haiku 5.5 6; Prompt chain: qwen3 8b 8, Haiku 5.5 21; Plan and execute: qwen3 8b 10, Haiku 5.5 23; Formalize then solve: qwen3 8b 23, Haiku 5.5 36">
+<div class="grp"><div class="cfg"><b>Simples</b><span>simple</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:4.0%"></div></div><span class="val">2</span><span class="tip">qwen3 8b · 2 de 50 jogos possíveis · 0 de 15 semanas perfeitas</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:12.0%"></div></div><span class="val">6</span><span class="tip">Haiku 5.5 · 6 de 50 jogos possíveis · 0 de 15 semanas perfeitas</span></div></div></div>
+<div class="grp"><div class="cfg"><b>Prompt chain</b><span>chain</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:16.0%"></div></div><span class="val">8</span><span class="tip">qwen3 8b · 8 de 50 jogos possíveis · 0 de 15 semanas perfeitas</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:42.0%"></div></div><span class="val">21</span><span class="tip">Haiku 5.5 · 21 de 50 jogos possíveis · 0 de 15 semanas perfeitas</span></div></div></div>
+<div class="grp"><div class="cfg"><b>Plan and execute</b><span>plan</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:20.0%"></div></div><span class="val">10</span><span class="tip">qwen3 8b · 10 de 50 jogos possíveis · 1 de 15 semanas perfeitas</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:46.0%"></div></div><span class="val">23</span><span class="tip">Haiku 5.5 · 23 de 50 jogos possíveis · 0 de 15 semanas perfeitas</span></div></div></div>
+<div class="grp"><div class="cfg"><b>Formalize then solve</b><span>formalize</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:46.0%"></div></div><span class="val">23</span><span class="tip">qwen3 8b · 23 de 50 jogos possíveis · 3 de 15 semanas perfeitas</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:72.0%"></div></div><span class="val">36</span><span class="tip">Haiku 5.5 · 36 de 50 jogos possíveis · 8 de 15 semanas perfeitas</span></div></div></div>
+      </div>
+      <div class="lesson"><p class="label">Como ler</p>
+        <p class="big">Só trocar o modelo: de 2 para 6. Só pôr o solver: de 2 para 23.</p>
+        <p class="small">Compare sempre barras da mesma versão, ou do mesmo modelo. Com a mesma versão, o Haiku foi melhor em todas. Os dois ganhos juntos chegam a 36.</p></div>
+      <details class="more"><summary>Ver como tabela, com custo e tempo</summary><div class="body table-wrap"><table>
+        <tr><th>Versão</th><th>Modelo</th><th>Válidos</th><th>Semanas perfeitas</th><th>Chamadas por semana</th><th>Segundos por semana</th><th>US$ por 1.000 semanas</th></tr>
+        <tr><td>Simples</td><td>qwen3 8b</td><td class="num">2/50</td><td class="num">0/15</td><td class="num">1</td><td class="num">15</td><td class="num">0,00</td></tr>
+        <tr><td>Simples</td><td>Haiku 5.5</td><td class="num">6/50</td><td class="num">0/15</td><td class="num">1</td><td class="num">3</td><td class="num">0,29</td></tr>
+        <tr><td>Prompt chain</td><td>qwen3 8b</td><td class="num">8/50</td><td class="num">0/15</td><td class="num">2</td><td class="num">66</td><td class="num">0,00</td></tr>
+        <tr><td>Prompt chain</td><td>Haiku 5.5</td><td class="num">21/50</td><td class="num">0/15</td><td class="num">2</td><td class="num">5</td><td class="num">0,75</td></tr>
+        <tr><td>Plan and execute</td><td>qwen3 8b</td><td class="num">10/50</td><td class="num">1/15</td><td class="num">5</td><td class="num">122</td><td class="num">0,00</td></tr>
+        <tr><td>Plan and execute</td><td>Haiku 5.5</td><td class="num">23/50</td><td class="num">0/15</td><td class="num">4,3</td><td class="num">8</td><td class="num">1,65</td></tr>
+        <tr><td>Formalize then solve</td><td>qwen3 8b</td><td class="num">23/50</td><td class="num">3/15</td><td class="num">1</td><td class="num">43</td><td class="num">0,00</td></tr>
+        <tr><td>Formalize then solve</td><td>Haiku 5.5</td><td class="num">36/50</td><td class="num">8/15</td><td class="num">1</td><td class="num">3</td><td class="num">0,41</td></tr>
+      </table><p>O qwen roda no Mac, então não tem custo por uso. O tempo dele é o de um Mac M4; o do Haiku, o da API.</p></div></details>
+    </div>
+  </section>
+
+  <section id="scheduler-calculo" data-title="Como o número é calculado" class="block alt gutter">
+    <div class="wrap">
+      <p class="label">Do código ao gráfico</p>
+      <h2>De onde sai o 36</h2>
+      <p class="key">Cada semana tem um <b>gabarito</b>, que nenhuma versão vê. A nota compara os jogos com ele.</p>
+      <div class="lane"><p class="lname">evaluate.js · PARA CADA SEMANA, VERSÃO E MODELO</p><div class="flow"><div class="node"><b>versão roda</b><span>sem o gabarito</span></div><span class="arrow" aria-hidden="true">→</span><div class="node"><b>jogos propostos</b><span>result.games</span></div><span class="arrow" aria-hidden="true">→</span><div class="node hub"><b>confere com o gabarito</b><span>checkGames(…, truth)</span></div><span class="arrow" aria-hidden="true">→</span><div class="node"><b>válidos e errados</b><span>valid · errors</span></div></div></div>
+<pre class="codebox"><span class="c">// 1. a versão monta os jogos, sem ver o gabarito</span>
+const result = await run(week, usage);
+<span class="c">// 2. as regras são conferidas com os dados verdadeiros (truth)</span>
+const { valid, errors } = checkGames(result.games, truth, week.slots);
+<span class="c">// 3. semana perfeita: nenhum erro e o máximo de jogos</span>
+perfect: !errors.length &amp;&amp; valid.length === bestGames</pre>
+      <div class="lane" style="margin-top:32px"><p class="lname">4. SOMA DAS 15 SEMANAS · FORMALIZE THEN SOLVE</p>
+        <div class="table-wrap"><table><tr><th>Modelo</th><th>Fáceis</th><th>Médias</th><th>Difíceis</th><th>Total</th></tr>
+          <tr><td>qwen3 8b</td><td class="num">6</td><td class="num">6</td><td class="num">11</td><td class="num"><b>23</b></td></tr>
+          <tr><td>Haiku 5.5</td><td class="num">7</td><td class="num">16</td><td class="num">13</td><td class="num"><b>36</b></td></tr>
+          <tr><td>Máximo possível</td><td class="num">8</td><td class="num">17</td><td class="num">25</td><td class="num"><b>50</b></td></tr></table></div></div>
+      <details class="more"><summary>Como cada medida é calculada</summary><div class="body table-wrap"><table>
+        <tr><th>Medida</th><th>Conta</th><th>Responde</th></tr>
+        <tr><td><b>Jogos válidos</b></td><td>soma de <code>valid.length</code></td><td>Quanto do possível foi aproveitado?</td></tr>
+        <tr><td><b>Jogos errados</b></td><td>propostos − válidos</td><td>Quantos dariam problema?</td></tr>
+        <tr><td><b>Semanas perfeitas</b></td><td>sem erro e no máximo</td><td>Quantas dava para usar sem mexer?</td></tr>
+        <tr><td><b>Leitura certa</b></td><td>lado, horários e limite iguais ao gabarito</td><td>O erro veio de ler ou de montar?</td></tr>
+        <tr><td><b>Custo</b></td><td>tokens × preço do modelo</td><td>Quanto custou chegar lá?</td></tr></table>
+        <p><b>De onde vem o máximo:</b> o mesmo solver roda com o gabarito antes do teste. Nas semanas fáceis e médias, conferimos o resultado com uma busca por força bruta.</p></div></details>
+      <p class="where">evaluate.js · rules.js · solver.js</p>
+    </div>
+  </section>
+
+  <section id="scheduler-erros" data-title="Válidos e errados" class="block gutter">
+    <div class="wrap">
+      <p class="label">A leitura mais importante</p>
+      <h2>Mais jogos que o prompt chain, com acerto parecido</h2>
+      <p class="key">Olhe <b>válidos e errados juntos</b>. Propor muito é fácil. Propor certo é o que conta.</p>
+      <div class="legend"><span><i class="sw s1"></i>Jogos válidos</span><span><i class="sw s2"></i>Jogos errados</span></div>
+      <div class="chart" role="img" aria-label="Jogos válidos e errados: Simples: qwen3 8b 2 válidos e 43 errados, Haiku 5.5 6 válidos e 34 errados; Prompt chain: qwen3 8b 8 válidos e 7 errados, Haiku 5.5 21 válidos e 8 errados; Plan and execute: qwen3 8b 10 válidos e 8 errados, Haiku 5.5 23 válidos e 12 errados; Formalize then solve: qwen3 8b 23 válidos e 23 errados, Haiku 5.5 36 válidos e 15 errados">
+<div class="grp"><div class="cfg"><b>Simples</b><span>simple</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:3.8%"></div><div class="fill s2" style="width:82.6%"></div></div><span class="val">2 · 43</span><span class="tip">qwen3 8b · 2 de 45 propostos estavam certos (4%)</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:11.5%"></div><div class="fill s2" style="width:65.3%"></div></div><span class="val">6 · 34</span><span class="tip">Haiku 5.5 · 6 de 40 propostos estavam certos (15%)</span></div></div></div>
+<div class="grp"><div class="cfg"><b>Prompt chain</b><span>chain</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:15.4%"></div><div class="fill s2" style="width:13.5%"></div></div><span class="val">8 · 7</span><span class="tip">qwen3 8b · 8 de 15 propostos estavam certos (53%)</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:40.4%"></div><div class="fill s2" style="width:15.4%"></div></div><span class="val">21 · 8</span><span class="tip">Haiku 5.5 · 21 de 29 propostos estavam certos (72%)</span></div></div></div>
+<div class="grp"><div class="cfg"><b>Plan and execute</b><span>plan</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:19.2%"></div><div class="fill s2" style="width:15.4%"></div></div><span class="val">10 · 8</span><span class="tip">qwen3 8b · 10 de 18 propostos estavam certos (56%)</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:44.2%"></div><div class="fill s2" style="width:23.1%"></div></div><span class="val">23 · 12</span><span class="tip">Haiku 5.5 · 23 de 35 propostos estavam certos (66%)</span></div></div></div>
+<div class="grp"><div class="cfg"><b>Formalize then solve</b><span>formalize</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:44.2%"></div><div class="fill s2" style="width:44.2%"></div></div><span class="val">23 · 23</span><span class="tip">qwen3 8b · 23 de 46 propostos estavam certos (50%)</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:69.2%"></div><div class="fill s2" style="width:28.8%"></div></div><span class="val">36 · 15</span><span class="tip">Haiku 5.5 · 36 de 51 propostos estavam certos (71%)</span></div></div></div>
+      </div>
+      <details class="more"><summary>Ver como tabela</summary><div class="body table-wrap"><table><tr><th>Versão</th><th>Modelo</th><th>Propostos</th><th>Válidos</th><th>Errados</th><th>Acerto do que propôs</th></tr>
+        <tr><td>Simples</td><td>qwen3 8b</td><td class="num">45</td><td class="num">2</td><td class="num">43</td><td class="num">4%</td></tr>
+        <tr><td>Simples</td><td>Haiku 5.5</td><td class="num">40</td><td class="num">6</td><td class="num">34</td><td class="num">15%</td></tr>
+        <tr><td>Prompt chain</td><td>qwen3 8b</td><td class="num">15</td><td class="num">8</td><td class="num">7</td><td class="num">53%</td></tr>
+        <tr><td>Prompt chain</td><td>Haiku 5.5</td><td class="num">29</td><td class="num">21</td><td class="num">8</td><td class="num">72%</td></tr>
+        <tr><td>Plan and execute</td><td>qwen3 8b</td><td class="num">18</td><td class="num">10</td><td class="num">8</td><td class="num">56%</td></tr>
+        <tr><td>Plan and execute</td><td>Haiku 5.5</td><td class="num">35</td><td class="num">23</td><td class="num">12</td><td class="num">66%</td></tr>
+        <tr><td>Formalize then solve</td><td>qwen3 8b</td><td class="num">46</td><td class="num">23</td><td class="num">23</td><td class="num">50%</td></tr>
+        <tr><td>Formalize then solve</td><td>Haiku 5.5</td><td class="num">51</td><td class="num">36</td><td class="num">15</td><td class="num">71%</td></tr>
+      </table></div></details>
+    </div>
+  </section>
+
+  <section id="scheduler-leitura" data-title="O ponto fraco" class="block alt gutter">
+    <div class="wrap">
+      <p class="label">Por que ainda erra</p>
+      <h2>O solver acredita no que o LLM leu</h2>
+      <p class="key">Todos os jogos errados do solver vieram de <b>horários mal lidos</b>. O pior caso é quem muda de ideia.</p>
+      <div class="chart" role="img" aria-label="Jogadores lidos certo: uma mensagem, qwen3 8b 71 de 130, Haiku 5.5 128 de 130; mudou de ideia, qwen3 8b 1 de 20, Haiku 5.5 3 de 20">
+<div class="grp"><div class="cfg"><b>Mandou uma mensagem</b><span>jogadores lidos certo</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:54.6%"></div></div><span class="val">71/130</span><span class="tip">qwen3 8b · 55% lidos certo</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:98.5%"></div></div><span class="val">128/130</span><span class="tip">Haiku 5.5 · 98% lidos certo</span></div></div></div>
+<div class="grp"><div class="cfg"><b>Mudou de ideia</b><span>jogadores lidos certo</span></div><div class="bars"><div class="bar named" tabindex="0"><span class="who">qwen3 8b</span><div class="track split"><div class="fill s1" style="width:5.0%"></div></div><span class="val">1/20</span><span class="tip">qwen3 8b · 5% lidos certo</span></div><div class="bar named" tabindex="0"><span class="who">Haiku 5.5</span><div class="track split"><div class="fill s1" style="width:15.0%"></div></div><span class="val">3/20</span><span class="tip">Haiku 5.5 · 15% lidos certo</span></div></div></div>
+      </div>
+      <div class="two" style="margin-top:36px">
+        <div class="card"><h3>O que a Olívia escreveu</h3><p class="small">"Sábado só a partir das 10h; terça, em qualquer horário. Outros dias não."</p><p class="small">"Gente, mudou aqui: terça não consigo mais."</p></div>
+        <div class="card verdict bad"><span class="tag">O Haiku anotou</span><p class="q" style="font-size:20px;margin-top:8px"><b>Terça, 19:00 e 20:30</b></p><p class="small">O certo era só sábado, 10:30.</p></div>
+      </div>
+      <p class="where">designs.js → extractPlayers</p>
+    </div>
+  </section>
+
+  <section id="scheduler-apresentar" data-title="Como apresentar" class="block gutter">
+    <div class="wrap">
+      <p class="label">Roteiro</p>
+      <h2>Cinco passos, um por tela</h2>
+      <p class="key">Comece pela <b>pergunta</b> e termine pelos <b>limites</b>.</p>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><div><h3><a href="#scheduler-problema">O problema</a></h3><p>"Temos mensagens informais e precisamos de uma agenda sem erros."</p></div></div>
+        <div class="step"><span class="n">2</span><div><h3><a href="#scheduler-versoes">As quatro versões</a></h3><p>"Cada versão muda uma peça, para sabermos o que fez diferença."</p></div></div>
+        <div class="step"><span class="n">3</span><div><h3><a href="#scheduler-resultados">O resultado</a></h3><p>"Com o Haiku, o solver fez 36 dos 50 jogos possíveis. O LLM sozinho fez 6."</p></div></div>
+        <div class="step"><span class="n">4</span><div><h3><a href="#scheduler-calculo">Como medimos</a></h3><p>"Conferimos cada jogo com um gabarito que nenhuma versão viu."</p></div></div>
+        <div class="step"><span class="n">5</span><div><h3><a href="#scheduler-leitura">O ponto fraco</a></h3><p>"Falta melhorar a leitura quando alguém muda de ideia."</p></div></div>
+      </div>
+      <details class="more" open><summary>Limites para dizer em voz alta</summary><div class="body">
+        <p><b>Amostra pequena:</b> 15 semanas, com mensagens geradas por nós. Diferenças de 1 ou 2 jogos são empate.</p>
+        <p><b>Semanas escolhidas:</b> nas médias e difíceis, ficaram só as que perdem jogos se montadas "na ordem". Isso favorece o solver, que também ganhou nas fáceis, sem esse filtro.</p>
+        <p><b>Sem raciocínio:</b> os dois modelos rodaram com o <i>thinking</i> desligado.</p>
+        <p><b>Ainda não está pronto para uso:</b> a melhor combinação acertou 8 de 15 semanas inteiras.</p></div></details>
+      <details class="more"><summary>Perguntas que podem fazer</summary><div class="body">
+        <p><b>Então planejar não funciona?</b> Aqui ajudou pouco. Nosso verificador também não avisa quando caberiam mais jogos.</p>
+        <p><b>Por que não usar sempre um solver?</b> Ele só serve quando dá para escrever as regras e o objetivo com exatidão.</p>
+        <p><b>E os outros agentes do artigo?</b> O router separa pedidos de tipos diferentes, e aqui só há um. Os workers dividem partes independentes: não servem para montar, mas podem ajudar a ler. Seria um bom próximo teste.</p></div></details>
     </div>
   </section>
   </article>

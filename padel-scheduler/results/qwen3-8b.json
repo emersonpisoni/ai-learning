@@ -1,0 +1,7208 @@
+[
+  {
+    "week": "easy-1",
+    "level": "easy",
+    "design": "simple",
+    "proposed": 3,
+    "valid": 0,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-19:00): Ana joga na esquerda, não na direita; Gabi joga na direita, não na esquerda",
+      "Jogo 2 (ter-20:30): Paulo joga na direita, não na esquerda; Paulo não pode em ter-20:30",
+      "Jogo 3 (qui-20:30): João não pode em qui-20:30; Ana joga na esquerda, não na direita; Ana não pode em qui-20:30; Gabi joga na direita, não na esquerda"
+    ],
+    "calls": 1,
+    "tokens": 733,
+    "seconds": 8.28038125,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-19:00",
+        "pairA": {
+          "left": "João",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Nando"
+        }
+      },
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Olívia",
+          "right": "Gabi"
+        },
+        "pairB": {
+          "left": "Paulo",
+          "right": "Nando"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "João",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Nando"
+        }
+      }
+    ]
+  },
+  {
+    "week": "easy-1",
+    "level": "easy",
+    "design": "chain",
+    "proposed": 1,
+    "valid": 1,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 5,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 1451,
+    "seconds": 26.172852583,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-19:00",
+        "pairA": {
+          "left": "Ana",
+          "right": "Gabi"
+        },
+        "pairB": {
+          "left": "João",
+          "right": "Nando"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-1",
+    "level": "easy",
+    "design": "plan",
+    "proposed": 2,
+    "valid": 2,
+    "bestGames": 2,
+    "perfect": true,
+    "errors": [],
+    "reading": {
+      "right": 5,
+      "total": 6,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 5663,
+    "seconds": 58.882158000000004,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-19:00",
+        "pairA": {
+          "left": "Ana",
+          "right": "Gabi"
+        },
+        "pairB": {
+          "left": "João",
+          "right": "Nando"
+        }
+      },
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Olívia",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Ana",
+          "right": "Gabi"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-1",
+    "level": "easy",
+    "design": "formalize",
+    "proposed": 2,
+    "valid": 2,
+    "bestGames": 2,
+    "perfect": true,
+    "errors": [],
+    "reading": {
+      "right": 5,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 742,
+    "seconds": 14.652074541999998,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-19:00",
+        "pairA": {
+          "left": "Olívia",
+          "right": "Gabi"
+        },
+        "pairB": {
+          "left": "João",
+          "right": "Nando"
+        }
+      },
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Olívia",
+          "right": "Gabi"
+        },
+        "pairB": {
+          "left": "João",
+          "right": "Nando"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-2",
+    "level": "easy",
+    "design": "simple",
+    "proposed": 3,
+    "valid": 1,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Caio não pode em ter-20:30; Léo não pode em ter-20:30",
+      "Jogo 3 (qui-20:30): João passa do limite de 1 jogo(s)"
+    ],
+    "calls": 1,
+    "tokens": 718,
+    "seconds": 8.187370041,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Caio"
+        },
+        "pairB": {
+          "left": "Ana",
+          "right": "Léo"
+        }
+      },
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "João",
+          "right": "Bruno"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Ana",
+          "right": "Léo"
+        },
+        "pairB": {
+          "left": "João",
+          "right": "Bruno"
+        }
+      }
+    ]
+  },
+  {
+    "week": "easy-2",
+    "level": "easy",
+    "design": "chain",
+    "proposed": 1,
+    "valid": 1,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 5,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 1428,
+    "seconds": 27.061949749999997,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Ana",
+          "right": "Léo"
+        },
+        "pairB": {
+          "left": "João",
+          "right": "Caio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "easy-2",
+    "level": "easy",
+    "design": "plan",
+    "proposed": 1,
+    "valid": 1,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 5,
+      "total": 6,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 4839,
+    "seconds": 56.95082924999999,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Ana",
+          "right": "Léo"
+        },
+        "pairB": {
+          "left": "João",
+          "right": "Caio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "easy-2",
+    "level": "easy",
+    "design": "formalize",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Caio não pode em ter-20:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 741,
+    "seconds": 15.573332749999997,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Bruno"
+        },
+        "pairB": {
+          "left": "Ana",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Bruno"
+        },
+        "pairB": {
+          "left": "Ana",
+          "right": "Caio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "easy-3",
+    "level": "easy",
+    "design": "simple",
+    "proposed": 2,
+    "valid": 0,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Heitor joga na direita, não na esquerda; Heitor não pode em ter-20:30",
+      "Jogo 2 (qui-20:30): Heitor joga na direita, não na esquerda"
+    ],
+    "calls": 1,
+    "tokens": 704,
+    "seconds": 9.572657875000004,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Duda",
+          "right": "Fábio"
+        },
+        "pairB": {
+          "left": "Heitor",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Léo",
+          "right": "Fábio"
+        },
+        "pairB": {
+          "left": "Heitor",
+          "right": "Caio"
+        }
+      }
+    ]
+  },
+  {
+    "week": "easy-3",
+    "level": "easy",
+    "design": "chain",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (qui-20:30): Duda não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 1454,
+    "seconds": 39.282213709000004,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Léo",
+          "right": "Caio"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Fábio"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Duda",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Léo",
+          "right": "Caio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-3",
+    "level": "easy",
+    "design": "plan",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (qui-20:30): Duda não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 6,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 4826,
+    "seconds": 80.25238866700002,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Léo",
+          "right": "Caio"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Fábio"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Duda",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Léo",
+          "right": "Caio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-3",
+    "level": "easy",
+    "design": "formalize",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 2,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (qui-19:00): Duda não pode em qui-19:00"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 763,
+    "seconds": 22.963356792000006,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Duda",
+          "right": "Fábio"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Léo",
+          "right": "Fábio"
+        },
+        "pairB": {
+          "left": "Duda",
+          "right": "Caio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-4",
+    "level": "easy",
+    "design": "simple",
+    "proposed": 2,
+    "valid": 0,
+    "bestGames": 1,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Ana joga na esquerda, não na direita; Léo joga na direita, não na esquerda; Olívia joga na esquerda, não na direita",
+      "Jogo 2 (qui-20:30): Léo joga na direita, não na esquerda"
+    ],
+    "calls": 1,
+    "tokens": 684,
+    "seconds": 9.084686958999985,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Sofia",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Léo",
+          "right": "Olívia"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Olívia",
+          "right": "Íris"
+        },
+        "pairB": {
+          "left": "Léo",
+          "right": "Duda"
+        }
+      }
+    ]
+  },
+  {
+    "week": "easy-4",
+    "level": "easy",
+    "design": "chain",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 1,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 4,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 1410,
+    "seconds": 40.726583958000006,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Léo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-4",
+    "level": "easy",
+    "design": "plan",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 1,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 4,
+      "total": 6,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 5829,
+    "seconds": 94.76370333400001,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Léo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-4",
+    "level": "easy",
+    "design": "formalize",
+    "proposed": 1,
+    "valid": 1,
+    "bestGames": 1,
+    "perfect": true,
+    "errors": [],
+    "reading": {
+      "right": 4,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 711,
+    "seconds": 20.834413165999983,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Olívia",
+          "right": "Duda"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Léo"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Léo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-5",
+    "level": "easy",
+    "design": "simple",
+    "proposed": 2,
+    "valid": 0,
+    "bestGames": 1,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Gabi joga na direita, não na esquerda",
+      "Jogo 2 (qui-20:30): Gabi joga na direita, não na esquerda; Marina não pode em qui-20:30"
+    ],
+    "calls": 1,
+    "tokens": 712,
+    "seconds": 10.213067791999988,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Gabi",
+          "right": "Marina"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Sofia"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Nando",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Marina"
+        }
+      }
+    ]
+  },
+  {
+    "week": "easy-5",
+    "level": "easy",
+    "design": "chain",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 1,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 6,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 1390,
+    "seconds": 35.318663999999984,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-5",
+    "level": "easy",
+    "design": "plan",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 1,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 6,
+      "total": 6,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 4531,
+    "seconds": 62.85179724999994,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "easy-5",
+    "level": "easy",
+    "design": "formalize",
+    "proposed": 1,
+    "valid": 1,
+    "bestGames": 1,
+    "perfect": true,
+    "errors": [],
+    "reading": {
+      "right": 6,
+      "total": 6,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 736,
+    "seconds": 19.74112295799999,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Karen",
+          "right": "Gabi"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Sofia"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "medium-1",
+    "level": "medium",
+    "design": "simple",
+    "proposed": 3,
+    "valid": 0,
+    "bestGames": 4,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Karen não pode em ter-20:30; Heitor joga na esquerda, não na direita; Fábio joga na direita, não na esquerda; Fábio não pode em ter-20:30",
+      "Jogo 2 (qui-20:30): Rafa joga na esquerda, não na direita; Edu não pode em qui-20:30",
+      "Jogo 3 (sab-10:30): Caio joga na direita, não na esquerda; Rafa joga na esquerda, não na direita; Edu não pode em sab-10:30"
+    ],
+    "calls": 1,
+    "tokens": 933,
+    "seconds": 14.183863582999969,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Karen",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Marina"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Heitor",
+          "right": "Rafa"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Edu"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Caio",
+          "right": "Rafa"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Edu"
+        }
+      }
+    ]
+  },
+  {
+    "week": "medium-1",
+    "level": "medium",
+    "design": "chain",
+    "proposed": 1,
+    "valid": 0,
+    "bestGames": 4,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (sab-10:30): Edu não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2188,
+    "seconds": 66.24722070900002,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Gabi",
+          "right": "Edu"
+        },
+        "pairB": {
+          "left": "Rafa",
+          "right": "Marina"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Edu",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "medium-1",
+    "level": "medium",
+    "design": "plan",
+    "proposed": 1,
+    "valid": 0,
+    "bestGames": 4,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (sab-10:30): Edu não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 10,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 7708,
+    "seconds": 137.43870425100002,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Gabi",
+          "right": "Edu"
+        },
+        "pairB": {
+          "left": "Rafa",
+          "right": "Marina"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Edu",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "medium-1",
+    "level": "medium",
+    "design": "formalize",
+    "proposed": 3,
+    "valid": 2,
+    "bestGames": 4,
+    "perfect": false,
+    "errors": [
+      "Jogo 3 (sab-10:30): Íris não pode em sab-10:30; Edu não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1165,
+    "seconds": 43.40675187500002,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Heitor",
+          "right": "Fábio"
+        },
+        "pairB": {
+          "left": "Rafa",
+          "right": "Marina"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "Rafa",
+          "right": "Bruno"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Marina"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Íris",
+          "right": "Bruno"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Edu"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Edu",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "medium-2",
+    "level": "medium",
+    "design": "simple",
+    "proposed": 5,
+    "valid": 0,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-19:00): Duda joga na direita, não na esquerda",
+      "Jogo 2 (ter-20:30): Caio não pode em ter-20:30",
+      "Jogo 3 (qui-20:30): Karen joga na direita, não na esquerda; Karen não pode em qui-20:30; Caio não pode em qui-20:30",
+      "Jogo 4 (sab-09:00): Léo joga na esquerda, não na direita; Heitor não está entre quem quer jogar",
+      "Jogo 5 (sab-10:30): Léo joga na esquerda, não na direita; Léo não pode em sab-10:30; Heitor não está entre quem quer jogar"
+    ],
+    "calls": 1,
+    "tokens": 993,
+    "seconds": 23.968518250000024,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-19:00",
+        "pairA": {
+          "left": "Duda",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Karen"
+        }
+      },
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "João",
+          "right": "Caio"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Karen"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Sofia",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Karen",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "Nando",
+          "right": "Léo"
+        },
+        "pairB": {
+          "left": "Marina",
+          "right": "Heitor"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Nando",
+          "right": "Léo"
+        },
+        "pairB": {
+          "left": "Marina",
+          "right": "Heitor"
+        }
+      }
+    ]
+  },
+  {
+    "week": "medium-2",
+    "level": "medium",
+    "design": "chain",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 5,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2033,
+    "seconds": 61.97963124900002,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "João",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "ambos",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "medium-2",
+    "level": "medium",
+    "design": "plan",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 5,
+      "total": 10,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 7038,
+    "seconds": 115.22171933200008,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "João",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "ambos",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "medium-2",
+    "level": "medium",
+    "design": "formalize",
+    "proposed": 3,
+    "valid": 1,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Duda não pode em ter-20:30",
+      "Jogo 2 (qui-20:30): João não pode em qui-20:30; Caio não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1102,
+    "seconds": 40.11926520800002,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "João",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Duda"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "João",
+          "right": "Caio"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Sofia"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Nando",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Marina",
+          "right": "Karen"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "João",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "ambos",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "medium-3",
+    "level": "medium",
+    "design": "simple",
+    "proposed": 4,
+    "valid": 0,
+    "bestGames": 4,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Heitor joga na direita, não na esquerda; Nando joga na esquerda, não na direita; Paulo joga na esquerda, não na direita",
+      "Jogo 2 (qui-19:00): Caio não pode em qui-19:00; Karen não pode em qui-19:00",
+      "Jogo 3 (qui-20:30): Caio não pode em qui-20:30; Karen não pode em qui-20:30",
+      "Jogo 4 (sab-10:30): Paulo joga na esquerda, não na direita; Fábio não pode em sab-10:30; Karen não pode em sab-10:30"
+    ],
+    "calls": 1,
+    "tokens": 1001,
+    "seconds": 18.389490625000093,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Heitor",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Paulo"
+        }
+      },
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Caio",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Karen"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Caio",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Karen"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Íris",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Karen"
+        }
+      }
+    ]
+  },
+  {
+    "week": "medium-3",
+    "level": "medium",
+    "design": "chain",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 4,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (sab-10:30): Fábio não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 1,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2093,
+    "seconds": 62.12648766600003,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Íris",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Fábio"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Caio",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Fábio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "medium-3",
+    "level": "medium",
+    "design": "plan",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 4,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (sab-10:30): Fábio não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 1,
+      "total": 10,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 6527,
+    "seconds": 111.33272945799993,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Íris",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Fábio"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Caio",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Fábio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "medium-3",
+    "level": "medium",
+    "design": "formalize",
+    "proposed": 4,
+    "valid": 1,
+    "bestGames": 4,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (qui-19:00): Heitor não pode em qui-19:00",
+      "Jogo 3 (qui-20:30): Heitor não pode em qui-20:30",
+      "Jogo 4 (sab-10:30): Fábio não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 1,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1153,
+    "seconds": 41.02440333300002,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Paulo",
+          "right": "Fábio"
+        },
+        "pairB": {
+          "left": "Caio",
+          "right": "Marina"
+        }
+      },
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Nando",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Ana"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Nando",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Ana"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Paulo",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Caio",
+          "right": "Fábio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "medium-4",
+    "level": "medium",
+    "design": "simple",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (sab-10:30): Olívia joga na esquerda, não na direita; Sofia não pode em sab-10:30; Gabi não pode em sab-10:30"
+    ],
+    "calls": 1,
+    "tokens": 914,
+    "seconds": 10.922113124999916,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Duda",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Fábio"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Edu",
+          "right": "Olívia"
+        },
+        "pairB": {
+          "left": "Sofia",
+          "right": "Gabi"
+        }
+      }
+    ]
+  },
+  {
+    "week": "medium-4",
+    "level": "medium",
+    "design": "chain",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 3,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2137,
+    "seconds": 62.80984562500008,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "medium-4",
+    "level": "medium",
+    "design": "plan",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 3,
+      "total": 10,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 6685,
+    "seconds": 104.88115537400009,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "medium-4",
+    "level": "medium",
+    "design": "formalize",
+    "proposed": 1,
+    "valid": 0,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (sab-10:30): Sofia não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 3,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1185,
+    "seconds": 42.97564575000003,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Duda",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Sofia",
+          "right": "Fábio"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "medium-5",
+    "level": "medium",
+    "design": "simple",
+    "proposed": 3,
+    "valid": 0,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Fábio joga na esquerda, não na direita",
+      "Jogo 2 (qui-20:30): Heitor joga na esquerda, não na direita; Heitor não pode em qui-20:30; Léo não pode em qui-20:30",
+      "Jogo 3 (sab-10:30): Karen não pode em sab-10:30; Edu não pode em sab-10:30"
+    ],
+    "calls": 1,
+    "tokens": 942,
+    "seconds": 13.921067124999944,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Karen",
+          "right": "Fábio"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Paulo"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Duda",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Léo",
+          "right": "Paulo"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Karen",
+          "right": "Edu"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Paulo"
+        }
+      }
+    ]
+  },
+  {
+    "week": "medium-5",
+    "level": "medium",
+    "design": "chain",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (qui-20:30): Heitor não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2206,
+    "seconds": 71.21488595899997,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Edu"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Nando",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Heitor",
+          "right": "Karen"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "ambos",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "medium-5",
+    "level": "medium",
+    "design": "plan",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (qui-20:30): Heitor não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 10,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 7138,
+    "seconds": 127.9551950429998,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Edu"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Nando",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Heitor",
+          "right": "Karen"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "ambos",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "medium-5",
+    "level": "medium",
+    "design": "formalize",
+    "proposed": 3,
+    "valid": 2,
+    "bestGames": 3,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-19:00): Íris não pode em ter-19:00"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 10,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1179,
+    "seconds": 46.76369583400001,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-19:00",
+        "pairA": {
+          "left": "Duda",
+          "right": "Karen"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Paulo"
+        }
+      },
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Duda",
+          "right": "Karen"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Edu"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Léo"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Paulo"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "ambos",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-1",
+    "level": "hard",
+    "design": "simple",
+    "proposed": 4,
+    "valid": 0,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (sab-10:30): Nando joga na direita, não na esquerda; Gabi não pode em sab-10:30",
+      "Jogo 2 (sab-10:30): Heitor não pode em sab-10:30",
+      "Jogo 3 (sab-10:30): Fábio não pode em sab-10:30; Rafa joga na esquerda, não na direita; Léo não pode em sab-10:30",
+      "Jogo 4 (sab-10:30): Gabi joga na direita, não na esquerda; Gabi não pode em sab-10:30; Heitor não pode em sab-10:30"
+    ],
+    "calls": 1,
+    "tokens": 1101,
+    "seconds": 24.626564333999994,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Karen",
+          "right": "Olívia"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Gabi"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Caio",
+          "right": "Duda"
+        },
+        "pairB": {
+          "left": "Heitor",
+          "right": "Íris"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Rafa"
+        },
+        "pairB": {
+          "left": "Léo",
+          "right": "Paulo"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Gabi",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Karen",
+          "right": "Íris"
+        }
+      }
+    ]
+  },
+  {
+    "week": "hard-1",
+    "level": "hard",
+    "design": "chain",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (qui-20:30): Duda não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 3,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2575,
+    "seconds": 96.54233325000003,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "João",
+          "right": "Duda"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Gabi"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "João",
+          "right": "Olívia"
+        },
+        "pairB": {
+          "left": "Sofia",
+          "right": "Nando"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-1",
+    "level": "hard",
+    "design": "plan",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (qui-20:30): Duda não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 3,
+      "total": 14,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 9740,
+    "seconds": 204.40379066600008,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "João",
+          "right": "Duda"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Gabi"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "João",
+          "right": "Olívia"
+        },
+        "pairB": {
+          "left": "Sofia",
+          "right": "Nando"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-1",
+    "level": "hard",
+    "design": "formalize",
+    "proposed": 5,
+    "valid": 3,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Léo não pode em ter-20:30; Sofia não pode em ter-20:30",
+      "Jogo 3 (qui-20:30): Duda não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 3,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1368,
+    "seconds": 59.5667780419999,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Léo",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Sofia",
+          "right": "Íris"
+        }
+      },
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Caio",
+          "right": "Gabi"
+        },
+        "pairB": {
+          "left": "Rafa",
+          "right": "Duda"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "João",
+          "right": "Gabi"
+        },
+        "pairB": {
+          "left": "Fábio",
+          "right": "Duda"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "João",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Sofia",
+          "right": "Karen"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Caio",
+          "right": "Olívia"
+        },
+        "pairB": {
+          "left": "Rafa",
+          "right": "Nando"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "João",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "ambos",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Rafa",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-2",
+    "level": "hard",
+    "design": "simple",
+    "proposed": 3,
+    "valid": 0,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Edu não pode em ter-20:30",
+      "Jogo 2 (qui-20:30): Caio joga na direita, não na esquerda; Gabi joga na esquerda, não na direita; Duda não pode em qui-20:30; Fábio não pode em qui-20:30",
+      "Jogo 3 (sab-10:30): Paulo joga na direita, não na esquerda; Marina não pode em sab-10:30; Olívia joga na direita, não na esquerda"
+    ],
+    "calls": 1,
+    "tokens": 1123,
+    "seconds": 18.395603166999994,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Heitor",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Karen",
+          "right": "Edu"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Caio",
+          "right": "Gabi"
+        },
+        "pairB": {
+          "left": "Duda",
+          "right": "Fábio"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Paulo",
+          "right": "Marina"
+        },
+        "pairB": {
+          "left": "Olívia",
+          "right": "Fábio"
+        }
+      }
+    ]
+  },
+  {
+    "week": "hard-2",
+    "level": "hard",
+    "design": "chain",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Olívia não pode em ter-20:30"
+    ],
+    "reading": {
+      "right": 8,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2755,
+    "seconds": 100.17509608299983,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Heitor",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Karen",
+          "right": "Olívia"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "Heitor",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Duda",
+          "right": "Paulo"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "ambos",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-2",
+    "level": "hard",
+    "design": "plan",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Olívia não pode em ter-20:30"
+    ],
+    "reading": {
+      "right": 8,
+      "total": 14,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 8380,
+    "seconds": 161.0784599159998,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Heitor",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Karen",
+          "right": "Olívia"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "Heitor",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Duda",
+          "right": "Paulo"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "ambos",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-2",
+    "level": "hard",
+    "design": "formalize",
+    "proposed": 6,
+    "valid": 3,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Olívia não pode em ter-20:30; Gabi não pode em ter-20:30",
+      "Jogo 3 (qui-20:30): Edu não pode em qui-20:30",
+      "Jogo 6 (sab-10:30): Marina não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 8,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1552,
+    "seconds": 71.89378262499999,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Karen",
+          "right": "Olívia"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Fábio"
+        }
+      },
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Edu",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Heitor",
+          "right": "Íris"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Edu",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Karen",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "Ana",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Heitor",
+          "right": "Marina"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "Duda",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Paulo"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Ana",
+          "right": "Fábio"
+        },
+        "pairB": {
+          "left": "Marina",
+          "right": "Paulo"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "ambos",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "ambos",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "direita",
+        "slots": [
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-3",
+    "level": "hard",
+    "design": "simple",
+    "proposed": 3,
+    "valid": 0,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Edu joga na esquerda, não na direita; Edu não pode em ter-20:30; Heitor joga na direita, não na esquerda",
+      "Jogo 2 (qui-20:30): Bruno não pode em qui-20:30; Ana não pode em qui-20:30; Olívia não pode em qui-20:30",
+      "Jogo 3 (sab-10:30): João não pode em sab-10:30"
+    ],
+    "calls": 1,
+    "tokens": 1132,
+    "seconds": 17.255924750000005,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Íris",
+          "right": "Edu"
+        },
+        "pairB": {
+          "left": "Heitor",
+          "right": "Rafa"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Bruno",
+          "right": "Ana"
+        },
+        "pairB": {
+          "left": "Paulo",
+          "right": "Olívia"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Marina",
+          "right": "João"
+        },
+        "pairB": {
+          "left": "Léo",
+          "right": "Caio"
+        }
+      }
+    ]
+  },
+  {
+    "week": "hard-3",
+    "level": "hard",
+    "design": "chain",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 5,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2701,
+    "seconds": 101.15191787499981,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "João",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "hard-3",
+    "level": "hard",
+    "design": "plan",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Caio não pode em ter-20:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 14,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 8504,
+    "seconds": 158.30156737499988,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Íris",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Paulo",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Olívia",
+          "right": "Caio"
+        },
+        "pairB": {
+          "left": "Paulo",
+          "right": "Heitor"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "João",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "hard-3",
+    "level": "hard",
+    "design": "formalize",
+    "proposed": 5,
+    "valid": 3,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 3 (qui-20:30): Rafa não pode em qui-20:30; Bruno não pode em qui-20:30; Caio não pode em qui-20:30",
+      "Jogo 5 (sab-10:30): Sofia não pode em sab-10:30; Ana não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 5,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1510,
+    "seconds": 64.23551087499992,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Íris",
+          "right": "Rafa"
+        },
+        "pairB": {
+          "left": "Paulo",
+          "right": "João"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Edu",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Marina",
+          "right": "Heitor"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Paulo",
+          "right": "Rafa"
+        },
+        "pairB": {
+          "left": "Bruno",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "Edu",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Olívia",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Olívia",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Léo",
+          "right": "Ana"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "João",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "hard-4",
+    "level": "hard",
+    "design": "simple",
+    "proposed": 3,
+    "valid": 0,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Ana joga na direita, não na esquerda; Heitor não pode em ter-20:30; Edu joga na esquerda, não na direita; Edu não pode em ter-20:30",
+      "Jogo 2 (qui-20:30): Olívia joga na direita, não na esquerda; Paulo joga na esquerda, não na direita; Caio joga na esquerda, não na direita",
+      "Jogo 3 (sab-10:30): Duda não pode em sab-10:30; Nando não pode em sab-10:30; Bruno não pode em sab-10:30"
+    ],
+    "calls": 1,
+    "tokens": 1110,
+    "seconds": 18.19195874999999,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Ana",
+          "right": "Heitor"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Edu"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Olívia",
+          "right": "Paulo"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Caio"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Marina",
+          "right": "Duda"
+        },
+        "pairB": {
+          "left": "Nando",
+          "right": "Bruno"
+        }
+      }
+    ]
+  },
+  {
+    "week": "hard-4",
+    "level": "hard",
+    "design": "chain",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 8,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2658,
+    "seconds": 92.15827187500008,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-4",
+    "level": "hard",
+    "design": "plan",
+    "proposed": 0,
+    "valid": 0,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [],
+    "reading": {
+      "right": 8,
+      "total": 14,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 9189,
+    "seconds": 172.4850936250002,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [],
+    "players": [
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-4",
+    "level": "hard",
+    "design": "formalize",
+    "proposed": 4,
+    "valid": 2,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 3 (qui-19:00): Duda não pode em qui-19:00",
+      "Jogo 4 (qui-20:30): Duda não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 8,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1501,
+    "seconds": 61.63952920800005,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-19:00",
+        "pairA": {
+          "left": "Gabi",
+          "right": "Marina"
+        },
+        "pairB": {
+          "left": "Edu",
+          "right": "Íris"
+        }
+      },
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Caio",
+          "right": "Bruno"
+        },
+        "pairB": {
+          "left": "Karen",
+          "right": "Marina"
+        }
+      },
+      {
+        "slot": "qui-19:00",
+        "pairA": {
+          "left": "Caio",
+          "right": "Íris"
+        },
+        "pairB": {
+          "left": "Karen",
+          "right": "Duda"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Nando",
+          "right": "Duda"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Sofia"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Ana",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Paulo",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Marina",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "esquerda",
+        "slots": [
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Caio",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "direita",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Edu",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Karen",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      }
+    ]
+  },
+  {
+    "week": "hard-5",
+    "level": "hard",
+    "design": "simple",
+    "proposed": 3,
+    "valid": 0,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Sofia joga na direita, não na esquerda; Bruno não pode em ter-20:30; Olívia joga na direita, não na esquerda; João joga na esquerda, não na direita; João não pode em ter-20:30",
+      "Jogo 2 (qui-20:30): Fábio não pode em qui-20:30; Duda joga na esquerda, não na direita; Rafa não pode em qui-20:30; Heitor joga na esquerda, não na direita",
+      "Jogo 3 (sab-10:30): Ana não pode em sab-10:30; Nando não pode em sab-10:30; Paulo não está entre quem quer jogar"
+    ],
+    "calls": 1,
+    "tokens": 1138,
+    "seconds": 17.594793125000084,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Sofia",
+          "right": "Bruno"
+        },
+        "pairB": {
+          "left": "Olívia",
+          "right": "João"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Duda"
+        },
+        "pairB": {
+          "left": "Rafa",
+          "right": "Heitor"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Ana",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Íris",
+          "right": "Paulo"
+        }
+      }
+    ]
+  },
+  {
+    "week": "hard-5",
+    "level": "hard",
+    "design": "chain",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (qui-20:30): Fábio não pode em qui-20:30; Rafa não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 4,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 2,
+    "tokens": 2850,
+    "seconds": 105.20975354200019,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Léo",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Rafa"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Rafa"
+        },
+        "pairB": {
+          "left": "Duda",
+          "right": "Olívia"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "hard-5",
+    "level": "hard",
+    "design": "plan",
+    "proposed": 2,
+    "valid": 1,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 2 (qui-20:30): Fábio não pode em qui-20:30; Rafa não pode em qui-20:30"
+    ],
+    "reading": {
+      "right": 4,
+      "total": 14,
+      "invented": 0
+    },
+    "plans": 4,
+    "calls": 5,
+    "tokens": 8988,
+    "seconds": 182.56229291700015,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Léo",
+          "right": "Sofia"
+        },
+        "pairB": {
+          "left": "Gabi",
+          "right": "Rafa"
+        }
+      },
+      {
+        "slot": "qui-20:30",
+        "pairA": {
+          "left": "Fábio",
+          "right": "Rafa"
+        },
+        "pairB": {
+          "left": "Duda",
+          "right": "Olívia"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  },
+  {
+    "week": "hard-5",
+    "level": "hard",
+    "design": "formalize",
+    "proposed": 4,
+    "valid": 0,
+    "bestGames": 5,
+    "perfect": false,
+    "errors": [
+      "Jogo 1 (ter-20:30): Heitor não pode em ter-20:30",
+      "Jogo 2 (ter-20:30): Bruno não pode em ter-20:30",
+      "Jogo 3 (sab-09:00): Olívia não pode em sab-09:00; Duda não pode em sab-09:00; Íris não pode em sab-09:00",
+      "Jogo 4 (sab-10:30): Nando não pode em sab-10:30; Ana não pode em sab-10:30"
+    ],
+    "reading": {
+      "right": 4,
+      "total": 14,
+      "invented": 0
+    },
+    "calls": 1,
+    "tokens": 1635,
+    "seconds": 74.38268150000017,
+    "usd": 0,
+    "badReplies": 0,
+    "games": [
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Gabi",
+          "right": "Marina"
+        },
+        "pairB": {
+          "left": "Heitor",
+          "right": "Olívia"
+        }
+      },
+      {
+        "slot": "ter-20:30",
+        "pairA": {
+          "left": "Léo",
+          "right": "Bruno"
+        },
+        "pairB": {
+          "left": "Duda",
+          "right": "Sofia"
+        }
+      },
+      {
+        "slot": "sab-09:00",
+        "pairA": {
+          "left": "Heitor",
+          "right": "Olívia"
+        },
+        "pairB": {
+          "left": "Duda",
+          "right": "Íris"
+        }
+      },
+      {
+        "slot": "sab-10:30",
+        "pairA": {
+          "left": "Gabi",
+          "right": "Nando"
+        },
+        "pairB": {
+          "left": "Ana",
+          "right": "Rafa"
+        }
+      }
+    ],
+    "players": [
+      {
+        "name": "Marina",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Olívia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Gabi",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Bruno",
+        "side": "direita",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Nando",
+        "side": "direita",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      },
+      {
+        "name": "Ana",
+        "side": "esquerda",
+        "slots": [
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Sofia",
+        "side": "direita",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Heitor",
+        "side": "esquerda",
+        "slots": [
+          "ter-19:00",
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Léo",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Fábio",
+        "side": "esquerda",
+        "slots": [
+          "qui-19:00",
+          "qui-20:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Duda",
+        "side": "esquerda",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Rafa",
+        "side": "direita",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 2
+      },
+      {
+        "name": "Íris",
+        "side": "ambos",
+        "slots": [
+          "ter-20:30",
+          "qui-19:00",
+          "qui-20:30",
+          "sab-09:00",
+          "sab-10:30"
+        ],
+        "maxGames": 1
+      }
+    ]
+  }
+]
