@@ -124,6 +124,46 @@ Jogadores lidos exatamente certo:
 5. **O ponto fraco é a mudança de ideia.** Quando a pessoa manda uma segunda mensagem, os dois modelos
    quase sempre erram.
 
+## Casos de uso ideais
+
+São sugestões a partir do que vimos aqui. **Fora do padel, não foram testadas neste estudo.**
+
+### Por arquitetura
+
+| Versão | Caso ideal | Exemplos |
+|---|---|---|
+| `simple` | uma tarefa só, que o modelo já faz bem | classificar um ticket, resumir uma conversa, escrever o aviso dos jogos marcados |
+| `chain` | etapas fixas, com resultado que o código confere | ler uma nota fiscal e conferir se os itens somam o total |
+| `plan` | o erro pode ser explicado e o modelo consegue corrigir | escrever código: roda os testes, lê a falha e corrige |
+| `formalize` | entrada em texto, regras exatas e um "melhor resultado" | escala de funcionários, grade de aulas, rotas de entrega, jogos de padel |
+
+`plan` foi mal no padel. Uma explicação provável: consertar um jogo pode estragar outro, porque os
+jogadores se repetem.
+
+Para escolher:
+
+1. **A simples já acerta o suficiente?** Fique com ela.
+2. **É preciso achar a melhor combinação dentro de regras exatas?** `formalize`.
+3. **O código consegue dizer se está certo?** Se basta descartar ou mandar para uma pessoa, `chain`.
+   Se o modelo consegue consertar, `plan`.
+4. **Nenhuma das anteriores?** Talvez falte informação (RAG ou ferramentas), ou seja um caso para um
+   agente, em que o modelo decide o próximo passo.
+
+### Por modelo
+
+| Modelo | Caso ideal | Evite |
+|---|---|---|
+| qwen3 8b local | tarefas simples e repetitivas, dados que não podem sair do computador, uso sem internet | textos com várias condições: leu certo 71 de 130 jogadores, mesmo com uma mensagem só |
+| Haiku 5.5 | extrair dados de texto em volume, rápido e barato: leu certo 128 de 130 | informações que mudam ao longo da conversa, sem conferência: leu certo 3 de 20 |
+
+No [estudo de modelos](../model-comparison/README.md), o qwen3 8b acertou 100% na classificação de
+tickets: depende da tarefa.
+
+### Como ficaria no padel de verdade
+
+> **Haiku** lê as mensagens → **cada jogador confirma** seus horários → **solver** monta os jogos →
+> **Haiku** escreve o aviso do grupo
+
 ## Por que não usamos as outras duas da família
 
 - **Intent router (1):** serve para pedidos de tipos diferentes. Aqui só há uma tarefa.
