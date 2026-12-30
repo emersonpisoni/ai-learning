@@ -52,21 +52,47 @@ erro de leitura passa pela primeira conferência e só aparece na segunda.
 
 ## Resultados
 
-15 semanas (5 fáceis, 5 médias, 5 difíceis), 50 jogos possíveis no total.
+### 1. Resultado de cada teste
 
-| Versão | Jogos válidos: qwen3 8b | Haiku 5.5 | Jogos errados: qwen3 8b | Haiku 5.5 | Semanas perfeitas: qwen3 8b | Haiku 5.5 |
-|---|---:|---:|---:|---:|---:|---:|
-| `simple` | 2 | 6 | 43 | 34 | 0 | 0 |
-| `chain` | 8 | 21 | 7 | 8 | 0 | 0 |
-| `plan` | 10 | 23 | 8 | 12 | 1 | 0 |
-| **`formalize`** | **23** | **36** | 23 | 15 | **3** | **8** |
+15 semanas (5 fáceis, 5 médias, 5 difíceis), 50 jogos possíveis no total. **Acerto** é a parte dos
+jogos propostos que estava certa. Em negrito, o melhor de cada modelo.
 
-| Versão | Chamadas por semana: qwen3 8b | Haiku 5.5 | Segundos por semana: qwen3 8b | Haiku 5.5 | US$ por 1.000 semanas (Haiku) |
-|---|---:|---:|---:|---:|---:|
-| `simple` | 1 | 1 | 15 | 3 | 0,29 |
-| `chain` | 2 | 2 | 66 | 5 | 0,75 |
-| `plan` | 5 | 4,3 | 122 | 8 | 1,65 |
-| `formalize` | 1 | 1 | 43 | 3 | 0,41 |
+| Versão | Modelo | Válidos | Errados | Acerto | Semanas perfeitas | Chamadas por semana | US$ por 1.000 semanas | Tempo por semana |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| `simple` | Haiku 5.5 | 6 | 34 | 15% | 0 | **1** | **0,29** | **3 s** |
+| | qwen3 8b | 2 | 43 | 4% | 0 | **1** | 0 | **15 s** |
+| `chain` | Haiku 5.5 | 21 | **8** | **72%** | 0 | 2 | 0,75 | 5 s |
+| | qwen3 8b | 8 | **7** | 53% | 0 | 2 | 0 | 66 s |
+| `plan` | Haiku 5.5 | 23 | 12 | 66% | 0 | 4,3 | 1,65 | 8 s |
+| | qwen3 8b | 10 | 8 | **56%** | 1 | 5 | 0 | 122 s |
+| `formalize` | Haiku 5.5 | **36** | 15 | 71% | **8** | **1** | 0,41 | **3 s** |
+| | qwen3 8b | **23** | 23 | 50% | **3** | **1** | 0 | 43 s |
+
+O qwen roda no Mac: não tem custo de API, só tempo e energia.
+
+### 2. O que se ganha em cada troca (Haiku)
+
+| Troca | Jogos válidos | Jogos errados | Custo | Valeu a pena? |
+|---|---:|---:|---:|---|
+| `simple` → `chain` | +15 | −26 | 2,6× maior | **Sim**, muito mais acerto |
+| `chain` → `plan` | +2 | +4 | 2,2× maior | **Não**, paga o dobro por quase nada |
+| `plan` → `formalize` | +13 | +3 | 4× menor | **Sim**, mais jogos por menos |
+
+Com o qwen a decisão seria a mesma, mas de `plan` para `formalize` os errados sobem mais: de 8 para 23.
+
+### 3. Quando usar cada uma
+
+| Versão | Superior em | Use quando | Evite quando |
+|---|---|---|---|
+| `simple` | preço por chamada e facilidade | a tarefa é fácil e os testes mostram que ela já acerta | há várias regras para combinar |
+| `chain` | menos jogos errados | errar é pior do que deixar algo de fora | você precisa do máximo de resultados |
+| `plan` | nada relevante neste estudo | o modelo consegue corrigir o erro apontado e não dá para usar solver | ele repete os erros, como aqui |
+| `formalize` | jogos válidos e custo por acerto | as regras são exatas e existe um "melhor resultado" | as regras são subjetivas ou a leitura não é confiável |
+
+**Decisão para este problema:** `formalize` com o Haiku, pedindo que cada jogador confirme seus horários
+antes, porque 15 dos 51 jogos propostos ainda saíram errados.
+
+### O ponto fraco: a leitura
 
 Jogadores lidos exatamente certo:
 
